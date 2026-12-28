@@ -21,13 +21,9 @@ struct LatestScoresApp: App {
         WindowGroup {
             Group {
                 if let league = selection {
-                    TabView(selection: Binding { league } set: { selection = $0 }) {
-                        ForEach(League.allCases) { league in
-                            Tab(league.abbreviation, systemImage: league.symbol, value: league) {
-                                LeagueView(league: league) { selection = nil }
-                            }
-                        }
-                    }
+                    // A fresh view per sport, so only the sport on screen loads.
+                    LeagueView(league: league) { selection = $0 }
+                        .id(league)
                 } else {
                     SportPicker { selection = $0 }
                 }

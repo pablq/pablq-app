@@ -19,14 +19,20 @@ struct LatestScoresWatchApp: App {
 
     var body: some Scene {
         WindowGroup {
+            // The four sports as icons, like the iPhone's home screen.
             NavigationStack(path: $path) {
-                List(League.allCases) { league in
-                    NavigationLink(value: league) {
-                        Label(league.abbreviation, systemImage: league.symbol)
-                            .font(.headline)
+                ScrollView {
+                    LazyVGrid(columns: [GridItem(spacing: 8), GridItem()], spacing: 8) {
+                        ForEach(League.allCases) { league in
+                            NavigationLink(value: league) {
+                                Image(systemName: league.symbol)
+                                    .font(.title2)
+                                    .frame(maxWidth: .infinity, minHeight: 64)
+                            }
+                            .accessibilityLabel(league.abbreviation)
+                        }
                     }
                 }
-                .navigationTitle("Scores")
                 .navigationDestination(for: League.self) { league in
                     WatchGamesView(league: league)
                 }

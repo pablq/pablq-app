@@ -5,7 +5,8 @@
 
 import SwiftUI
 
-/// A league's games, grouped like the iPhone app, with favorites pinned and striped.
+/// A league's games in the iPhone app's order, favorites first and striped.
+/// No title or headers: the back button is the only chrome.
 struct WatchGamesView: View {
     let league: League
 
@@ -20,7 +21,6 @@ struct WatchGamesView: View {
 
     var body: some View {
         content
-            .navigationTitle(league.abbreviation)
             .polling(scoreboard)
     }
 
@@ -29,14 +29,8 @@ struct WatchGamesView: View {
             if games.isEmpty {
                 ContentUnavailableView("No \(league.abbreviation) games today", systemImage: league.symbol)
             } else {
-                List {
-                    ForEach(GameSection.sections(for: games, favorites: favorites)) { section in
-                        Section(section.title) {
-                            ForEach(section.games) { game in
-                                WatchGameRow(game: game, league: league, favorites: favorites)
-                            }
-                        }
-                    }
+                List(GameSection.sections(for: games, favorites: favorites).flatMap(\.games)) { game in
+                    WatchGameRow(game: game, league: league, favorites: favorites)
                 }
             }
         } else if scoreboard.failed {
@@ -64,8 +58,8 @@ private struct WatchGameRow: View {
                     .clipShape(.capsule)
             }
             GameStatusLabel(game: game)
-            TeamScoreRow(side: game.away, game: game, league: league, style: .compact)
-            TeamScoreRow(side: game.home, game: game, league: league, style: .compact)
+            TeamScoreRow(side: game.away, game: game, league: league)
+            TeamScoreRow(side: game.home, game: game, league: league)
         }
         .padding(.vertical, 4)
         .accessibilityElement(children: .combine)

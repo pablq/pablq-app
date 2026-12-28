@@ -41,17 +41,9 @@ struct TeamWidgetView: View {
             .widgetURL(entry.team?.league.url)
     }
 
+    /// Paper on the Home Screen. No team stripe: the widget is always your team.
     @ViewBuilder private var background: some View {
-        if isSystemFamily {
-            VStack(spacing: 0) {
-                if let team = entry.team, entry.game != nil {
-                    TeamStripe(team: team).frame(height: 6)
-                }
-                Rectangle().fill(Color.paper)
-            }
-        } else {
-            Color.clear
-        }
+        if isSystemFamily { Color.paper } else { Color.clear }
     }
 
     /// Home Screen sizes, which only exist on iOS.
@@ -80,7 +72,7 @@ struct TeamWidgetView: View {
             #endif
             default:
                 #if os(iOS)
-                SystemGameView(game: game, team: team, isMedium: family == .systemMedium)
+                SystemGameView(game: game, team: team)
                 #else
                 RectangularGameView(game: game, league: team.league)
                 #endif
@@ -103,28 +95,30 @@ struct TeamWidgetView: View {
 
 // MARK: - Families
 
+/// Just the game, with the sport's icon in the corner so widgets for
+/// different sports are easy to tell apart.
 private struct SystemGameView: View {
     let game: Game
     let team: Team
-    let isMedium: Bool
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Label(team.league.abbreviation, systemImage: team.league.symbol)
-                .font(.caption2.weight(.bold))
-                .foregroundStyle(.secondary)
+        VStack(alignment: .leading, spacing: 4) {
             Spacer(minLength: 0)
             GameStatusLabel(game: game)
-            TeamScoreRow(side: game.away, game: game, league: team.league, style: isMedium ? .full : .compact)
-            TeamScoreRow(side: game.home, game: game, league: team.league, style: isMedium ? .full : .compact)
-            if isMedium, game.state != .upcoming, !game.notes.isEmpty {
-                Text(game.notes.prefix(2).joined(separator: " · "))
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                    .lineLimit(1)
-            }
+            TeamScoreRow(side: game.away, game: game, league: team.league)
+            TeamScoreRow(side: game.home, game: game, league: team.league)
         }
-        .padding(.top, 4)
+        .overlay(alignment: .topTrailing) { SportIcon(league: team.league) }
+    }
+}
+
+private struct SportIcon: View {
+    let league: League
+
+    var body: some View {
+        Image(systemName: league.symbol)
+            .font(.title3)
+            .accessibilityLabel(league.abbreviation)
     }
 }
 
@@ -199,11 +193,6 @@ private struct MessageView: View {
             Text(message)
         } else {
             VStack(alignment: .leading, spacing: 4) {
-                if let team = entry.team {
-                    Label(team.league.abbreviation, systemImage: team.league.symbol)
-                        .font(.caption2.weight(.bold))
-                        .foregroundStyle(.secondary)
-                }
                 Spacer(minLength: 0)
                 Text(message).font(.headline)
                 if entry.team == nil {
@@ -213,6 +202,9 @@ private struct MessageView: View {
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
+            .overlay(alignment: .topTrailing) {
+                if let team = entry.team { SportIcon(league: team.league) }
+            }
         }
     }
 }

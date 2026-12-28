@@ -5,8 +5,8 @@
 
 import SwiftUI
 
-/// A scoreboard card: status, away team over home team, and top performers.
-/// A favorite's game carries a stripe in that team's two colors. Tapping opens
+/// A scoreboard card: status, then away team over home team. A favorite's
+/// game carries a stripe in that team's two colors. Tapping opens
 /// the game on ESPN or NHL.com.
 struct GameCard: View {
     let game: Game
@@ -23,27 +23,18 @@ struct GameCard: View {
         Button {
             if let link = game.link { openURL(link) }
         } label: {
-            VStack(alignment: .leading, spacing: 8) {
+            VStack(alignment: .leading, spacing: 6) {
                 GameStatusLabel(game: game)
                 TeamScoreRow(side: game.away, game: game, league: league)
                 TeamScoreRow(side: game.home, game: game, league: league)
-                if game.state != .upcoming, !game.notes.isEmpty {
-                    Divider()
-                    ForEach(game.notes, id: \.self) { note in
-                        Text(note)
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                            .lineLimit(1)
-                    }
-                }
             }
             .padding(14)
-            .padding(.top, favoriteTeam == nil ? 0 : 6)
+            .padding(.top, favoriteTeam == nil ? 0 : 4)
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(Color.card)
             .overlay(alignment: .top) {
                 if let favoriteTeam {
-                    TeamStripe(team: favoriteTeam).frame(height: 6)
+                    TeamStripe(team: favoriteTeam).frame(height: 4)
                 }
             }
             .clipShape(.rect(cornerRadius: 16))

@@ -35,20 +35,10 @@ final class Scoreboard {
         }
     }
 
-    var liveCount: Int {
-        games?.filter { $0.state == .live }.count ?? 0
-    }
-
-    /// "Updated 4:05 PM · 2 live", like the website's status line.
-    var summary: String {
-        var parts: [String] = []
-        if failed, games != nil {
-            parts.append("Update failed · retrying")
-        } else if let updatedAt {
-            parts.append("Updated \(updatedAt.formatted(date: .omitted, time: .shortened))")
-        }
-        if liveCount > 0 { parts.append("\(liveCount) live") }
-        return parts.joined(separator: " · ")
+    /// Scores are on screen but the latest refresh failed, so they may be old.
+    /// The only time freshness is worth mentioning.
+    var isStale: Bool {
+        failed && games != nil
     }
 }
 

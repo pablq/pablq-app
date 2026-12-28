@@ -5,8 +5,8 @@
 
 import SwiftUI
 
-/// What the app opens to: four big sport tiles. Nothing loads until one is
-/// tapped; then the sports move into the tab bar.
+/// What the app opens to: four big sport icons. Nothing loads until one is
+/// tapped; then the sports move into the icon row above the scores.
 struct SportPicker: View {
     let pick: (League) -> Void
 
@@ -23,20 +23,13 @@ struct SportPicker: View {
                                 .fill(Color.card)
                                 .aspectRatio(1, contentMode: .fit)
                                 .overlay {
-                                    VStack(spacing: 14) {
-                                        Image(systemName: league.symbol)
-                                            .font(.system(size: 44))
-                                            // Same box for every symbol, so the names line up.
-                                            .frame(height: 56)
-                                            .accessibilityHidden(true)
-                                        Text(league.abbreviation)
-                                            .font(.headline)
-                                            .tracking(1.5)
-                                    }
+                                    Image(systemName: league.symbol)
+                                        .font(.system(size: 48))
                                 }
                                 .contentShape(.rect(cornerRadius: 20))
                         }
                         .buttonStyle(.plain)
+                        .accessibilityLabel(league.abbreviation)
                     }
                 }
                 .padding()
