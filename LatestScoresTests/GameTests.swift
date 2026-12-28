@@ -68,7 +68,8 @@ struct GameTests {
     }
 
     @Test func sectionsPinFavoritesThenOrderByState() {
-        let now = Date.now
+        // Noon, so "an hour from now" is still today whenever the test runs.
+        let now = Calendar.current.date(bySettingHour: 12, minute: 0, second: 0, of: .now)!
         let games = [
             game("final", .final, start: now - 7200),
             game("later", .upcoming, start: now + 3600),
