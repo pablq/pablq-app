@@ -8,13 +8,16 @@ import SwiftUI
 /// One league's games as scoreboard cards, grouped and refreshed live.
 struct LeagueView: View {
     let league: League
+    /// Back to the sport tiles, like the website's title link.
+    var showAllSports: () -> Void = {}
 
     @State private var scoreboard: Scoreboard
     @State private var isPickingFavorites = false
     @Environment(\.scenePhase) private var scenePhase
 
-    init(league: League) {
+    init(league: League, showAllSports: @escaping () -> Void = {}) {
         self.league = league
+        self.showAllSports = showAllSports
         _scoreboard = State(initialValue: Scoreboard(league: league))
     }
 
@@ -27,6 +30,9 @@ struct LeagueView: View {
                 .navigationTitle(league.abbreviation)
                 .navigationSubtitle(scoreboard.summary)
                 .toolbar {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button("All sports", systemImage: "square.grid.2x2", action: showAllSports)
+                    }
                     ToolbarItem(placement: .topBarTrailing) {
                         Button("Your \(league.abbreviation) teams", systemImage: favorites.isEmpty ? "star" : "star.fill") {
                             isPickingFavorites = true

@@ -7,26 +7,26 @@ import SwiftUI
 
 @main
 struct LatestScoresApp: App {
-    /// The league on screen, remembered between launches like the website's last league.
-    @AppStorage("league") private var selection: League = .nba
-
-    init() {
-        // First launch: open a league with favorites, if any were synced from iCloud.
-        if UserDefaults.standard.string(forKey: "league") == nil,
-           let league = League.allCases.first(where: { !Favorites.shared.teams(in: $0).isEmpty }) {
-            selection = league
-        }
-    }
+    /// The league on screen. It starts empty, so nothing loads until a sport
+    /// is picked, or a widget or link opens one.
+    @State private var selection: League?
 
     var body: some Scene {
         WindowGroup {
-            TabView(selection: $selection) {
-                ForEach(League.allCases) { league in
-                    Tab(league.abbreviation, systemImage: league.symbol, value: league) {
-                        LeagueView(league: league)
+            Group {
+                if let league = selection {
+                    TabView(selection: Binding { league } set: { selection = $0 }) {
+                        ForEach(League.allCases) { league in
+                            Tab(league.abbreviation, systemImage: league.symbol, value: league) {
+                                LeagueView(league: league) { selection = nil }
+                            }
+                        }
                     }
+                } else {
+                    SportPicker { selection = $0 }
                 }
             }
+            .animation(.default, value: selection == nil)
             .onOpenURL { url in
                 if let league = League(url: url) { selection = league }
             }
