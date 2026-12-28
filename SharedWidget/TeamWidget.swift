@@ -47,7 +47,7 @@ struct TeamWidgetView: View {
                 if let team = entry.team, entry.game != nil {
                     TeamStripe(team: team).frame(height: 6)
                 }
-                Rectangle().fill(.background)
+                Rectangle().fill(Color.paper)
             }
         } else {
             Color.clear
@@ -137,7 +137,7 @@ private struct RectangularGameView: View {
             Text(game.statusText())
                 .font(.caption2.weight(.bold))
                 .textCase(.uppercase)
-                .foregroundStyle(game.state == .live ? .red : .secondary)
+                .foregroundStyle(game.state == .live ? AnyShapeStyle(Color.live) : AnyShapeStyle(.secondary))
                 .widgetAccentable()
             row(game.away)
             row(game.home)

@@ -5,7 +5,8 @@
 
 import SwiftUI
 
-/// "● 3RD · 4:12" in red for live games; start time or final status otherwise.
+/// "● 3RD · 4:12" in amber for live games; start time or final status otherwise.
+/// Monospaced, like a scoreboard clock.
 struct GameStatusLabel: View {
     let game: Game
 
@@ -18,13 +19,13 @@ struct GameStatusLabel: View {
                         .symbolEffect(.pulse)
                     Text(game.statusText())
                 }
-                .foregroundStyle(.red)
+                .foregroundStyle(Color.live)
             } else {
                 Text(game.statusText())
                     .foregroundStyle(.secondary)
             }
         }
-        .font(.caption.weight(.bold))
+        .font(.caption.monospaced().weight(.semibold))
         .textCase(.uppercase)
         .lineLimit(1)
     }
@@ -56,7 +57,7 @@ struct TeamScoreRow: View {
                 Text(score, format: .number)
                     .font(style == .full ? .title3 : .headline)
                     .fontWeight(lost ? .regular : .bold)
-                    .monospacedDigit()
+                    .fontDesign(.monospaced)
                     .contentTransition(.numericText(value: Double(score)))
             }
         }

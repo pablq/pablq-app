@@ -23,7 +23,7 @@ struct LeagueView: View {
     var body: some View {
         NavigationStack {
             content
-                .background(Color(.systemGroupedBackground))
+                .background(Color.paper)
                 .navigationTitle(league.abbreviation)
                 .navigationSubtitle(scoreboard.summary)
                 .toolbar {

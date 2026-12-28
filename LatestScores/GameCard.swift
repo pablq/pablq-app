@@ -40,7 +40,7 @@ struct GameCard: View {
             .padding(14)
             .padding(.top, favoriteTeam == nil ? 0 : 6)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color(.secondarySystemGroupedBackground))
+            .background(Color.card)
             .overlay(alignment: .top) {
                 if let favoriteTeam {
                     TeamStripe(team: favoriteTeam).frame(height: 6)
@@ -58,5 +58,5 @@ struct GameCard: View {
 #Preview {
     GameCard(game: .sample, league: .nba, favorites: ["CHI"])
         .padding()
-        .background(Color(.systemGroupedBackground))
+        .background(Color.paper)
 }

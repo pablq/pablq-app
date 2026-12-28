@@ -53,29 +53,17 @@ enum TeamDirectory {
         for (key, list) in rows {
             guard let league = League(rawValue: key) else { continue }
             result[league] = list.map { row in
-                let primary = Color(hex: row.color) ?? .gray
+                let primary = Color.team(hex: row.color) ?? .gray
                 return Team(
                     league: league,
                     abbr: row.abbr,
                     location: row.location,
                     name: row.name,
                     primary: primary,
-                    secondary: Color(hex: row.alt) ?? primary
+                    secondary: Color.team(hex: row.alt) ?? primary
                 )
             }
         }
         return result
-    }
-}
-
-extension Color {
-    /// Six-digit hex such as "e31937", as ESPN provides team colors.
-    init?(hex: String) {
-        guard hex.count == 6, let value = UInt32(hex, radix: 16) else { return nil }
-        self.init(
-            red: Double((value >> 16) & 0xff) / 255,
-            green: Double((value >> 8) & 0xff) / 255,
-            blue: Double(value & 0xff) / 255
-        )
     }
 }

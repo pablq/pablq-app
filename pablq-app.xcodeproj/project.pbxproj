@@ -7,36 +7,36 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		5CA1E0000000000000000039 /* LatestScoresWidgetExtension.appex */ = {isa = PBXBuildFile; fileRef = 5CA1E0000000000000000012; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		5CA1E000000000000000003B /* LatestScoresWatch.app */ = {isa = PBXBuildFile; fileRef = 5CA1E000000000000000001A; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		5CA1E000000000000000003D /* LatestScoresWatchWidgetExtension.appex */ = {isa = PBXBuildFile; fileRef = 5CA1E0000000000000000022; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5CA1E0000000000000000039 /* LatestScoresWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5CA1E0000000000000000012 /* LatestScoresWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5CA1E000000000000000003B /* LatestScoresWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 5CA1E000000000000000001A /* LatestScoresWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5CA1E000000000000000003D /* LatestScoresWatchWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5CA1E0000000000000000022 /* LatestScoresWatchWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		5CA1E0000000000000000031 = {
+		5CA1E0000000000000000031 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 5CA1E000000000000000003F;
+			containerPortal = 5CA1E000000000000000003F /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5CA1E0000000000000000011;
 			remoteInfo = LatestScoresWidgetExtension;
 		};
-		5CA1E0000000000000000033 = {
+		5CA1E0000000000000000033 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 5CA1E000000000000000003F;
+			containerPortal = 5CA1E000000000000000003F /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5CA1E0000000000000000019;
 			remoteInfo = LatestScoresWatch;
 		};
-		5CA1E0000000000000000035 = {
+		5CA1E0000000000000000035 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 5CA1E000000000000000003F;
+			containerPortal = 5CA1E000000000000000003F /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5CA1E0000000000000000021;
 			remoteInfo = LatestScoresWatchWidgetExtension;
 		};
-		5CA1E0000000000000000037 = {
+		5CA1E0000000000000000037 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 5CA1E000000000000000003F;
+			containerPortal = 5CA1E000000000000000003F /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5CA1E0000000000000000009;
 			remoteInfo = LatestScores;
@@ -50,7 +50,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				5CA1E0000000000000000039,
+				5CA1E0000000000000000039 /* LatestScoresWidgetExtension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -61,7 +61,7 @@
 			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
 			dstSubfolderSpec = 16;
 			files = (
-				5CA1E000000000000000003B,
+				5CA1E000000000000000003B /* LatestScoresWatch.app in Embed Watch Content */,
 			);
 			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -72,7 +72,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				5CA1E000000000000000003D,
+				5CA1E000000000000000003D /* LatestScoresWatchWidgetExtension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -131,35 +131,35 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		5CA1E000000000000000000C = {
+		5CA1E000000000000000000C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E0000000000000000014 = {
+		5CA1E0000000000000000014 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E000000000000000001C = {
+		5CA1E000000000000000001C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E0000000000000000024 = {
+		5CA1E0000000000000000024 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E000000000000000002C = {
+		5CA1E000000000000000002C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -201,19 +201,19 @@
 /* Begin PBXNativeTarget section */
 		5CA1E0000000000000000009 /* LatestScores */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5CA1E000000000000000000E;
+			buildConfigurationList = 5CA1E000000000000000000E /* Build configuration list for PBXNativeTarget "LatestScores" */;
 			buildPhases = (
-				5CA1E000000000000000000B,
-				5CA1E000000000000000000C,
-				5CA1E000000000000000000D,
-				5CA1E000000000000000003A,
-				5CA1E000000000000000003C,
+				5CA1E000000000000000000B /* Sources */,
+				5CA1E000000000000000000C /* Frameworks */,
+				5CA1E000000000000000000D /* Resources */,
+				5CA1E000000000000000003A /* Embed Foundation Extensions */,
+				5CA1E000000000000000003C /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				5CA1E0000000000000000032,
-				5CA1E0000000000000000034,
+				5CA1E0000000000000000032 /* PBXTargetDependency */,
+				5CA1E0000000000000000034 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				5CA1E0000000000000000001 /* Shared */,
@@ -223,16 +223,16 @@
 			packageProductDependencies = (
 			);
 			productName = LatestScores;
-			productReference = 5CA1E000000000000000000A;
+			productReference = 5CA1E000000000000000000A /* LatestScores.app */;
 			productType = "com.apple.product-type.application";
 		};
 		5CA1E0000000000000000011 /* LatestScoresWidgetExtension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5CA1E0000000000000000016;
+			buildConfigurationList = 5CA1E0000000000000000016 /* Build configuration list for PBXNativeTarget "LatestScoresWidgetExtension" */;
 			buildPhases = (
-				5CA1E0000000000000000013,
-				5CA1E0000000000000000014,
-				5CA1E0000000000000000015,
+				5CA1E0000000000000000013 /* Sources */,
+				5CA1E0000000000000000014 /* Frameworks */,
+				5CA1E0000000000000000015 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -247,22 +247,22 @@
 			packageProductDependencies = (
 			);
 			productName = LatestScoresWidgetExtension;
-			productReference = 5CA1E0000000000000000012;
+			productReference = 5CA1E0000000000000000012 /* LatestScoresWidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 		5CA1E0000000000000000019 /* LatestScoresWatch */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5CA1E000000000000000001E;
+			buildConfigurationList = 5CA1E000000000000000001E /* Build configuration list for PBXNativeTarget "LatestScoresWatch" */;
 			buildPhases = (
-				5CA1E000000000000000001B,
-				5CA1E000000000000000001C,
-				5CA1E000000000000000001D,
-				5CA1E000000000000000003E,
+				5CA1E000000000000000001B /* Sources */,
+				5CA1E000000000000000001C /* Frameworks */,
+				5CA1E000000000000000001D /* Resources */,
+				5CA1E000000000000000003E /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				5CA1E0000000000000000036,
+				5CA1E0000000000000000036 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				5CA1E0000000000000000001 /* Shared */,
@@ -272,16 +272,16 @@
 			packageProductDependencies = (
 			);
 			productName = LatestScoresWatch;
-			productReference = 5CA1E000000000000000001A;
+			productReference = 5CA1E000000000000000001A /* LatestScoresWatch.app */;
 			productType = "com.apple.product-type.application";
 		};
 		5CA1E0000000000000000021 /* LatestScoresWatchWidgetExtension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5CA1E0000000000000000026;
+			buildConfigurationList = 5CA1E0000000000000000026 /* Build configuration list for PBXNativeTarget "LatestScoresWatchWidgetExtension" */;
 			buildPhases = (
-				5CA1E0000000000000000023,
-				5CA1E0000000000000000024,
-				5CA1E0000000000000000025,
+				5CA1E0000000000000000023 /* Sources */,
+				5CA1E0000000000000000024 /* Frameworks */,
+				5CA1E0000000000000000025 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -296,21 +296,21 @@
 			packageProductDependencies = (
 			);
 			productName = LatestScoresWatchWidgetExtension;
-			productReference = 5CA1E0000000000000000022;
+			productReference = 5CA1E0000000000000000022 /* LatestScoresWatchWidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 		5CA1E0000000000000000029 /* LatestScoresTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5CA1E000000000000000002E;
+			buildConfigurationList = 5CA1E000000000000000002E /* Build configuration list for PBXNativeTarget "LatestScoresTests" */;
 			buildPhases = (
-				5CA1E000000000000000002B,
-				5CA1E000000000000000002C,
-				5CA1E000000000000000002D,
+				5CA1E000000000000000002B /* Sources */,
+				5CA1E000000000000000002C /* Frameworks */,
+				5CA1E000000000000000002D /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				5CA1E0000000000000000038,
+				5CA1E0000000000000000038 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				5CA1E0000000000000000007 /* LatestScoresTests */,
@@ -319,7 +319,7 @@
 			packageProductDependencies = (
 			);
 			productName = LatestScoresTests;
-			productReference = 5CA1E000000000000000002A;
+			productReference = 5CA1E000000000000000002A /* LatestScoresTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
@@ -350,7 +350,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 5CA1E0000000000000000042;
+			buildConfigurationList = 5CA1E0000000000000000042 /* Build configuration list for PBXProject "pablq-app" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -374,35 +374,35 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		5CA1E000000000000000000D = {
+		5CA1E000000000000000000D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E0000000000000000015 = {
+		5CA1E0000000000000000015 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E000000000000000001D = {
+		5CA1E000000000000000001D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E0000000000000000025 = {
+		5CA1E0000000000000000025 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E000000000000000002D = {
+		5CA1E000000000000000002D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -412,35 +412,35 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		5CA1E000000000000000000B = {
+		5CA1E000000000000000000B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E0000000000000000013 = {
+		5CA1E0000000000000000013 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E000000000000000001B = {
+		5CA1E000000000000000001B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E0000000000000000023 = {
+		5CA1E0000000000000000023 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5CA1E000000000000000002B = {
+		5CA1E000000000000000002B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -450,81 +450,29 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		5CA1E0000000000000000032 = {
+		5CA1E0000000000000000032 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 5CA1E0000000000000000011 /* LatestScoresWidgetExtension */;
-			targetProxy = 5CA1E0000000000000000031;
+			targetProxy = 5CA1E0000000000000000031 /* PBXContainerItemProxy */;
 		};
-		5CA1E0000000000000000034 = {
+		5CA1E0000000000000000034 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 5CA1E0000000000000000019 /* LatestScoresWatch */;
-			targetProxy = 5CA1E0000000000000000033;
+			targetProxy = 5CA1E0000000000000000033 /* PBXContainerItemProxy */;
 		};
-		5CA1E0000000000000000036 = {
+		5CA1E0000000000000000036 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 5CA1E0000000000000000021 /* LatestScoresWatchWidgetExtension */;
-			targetProxy = 5CA1E0000000000000000035;
+			targetProxy = 5CA1E0000000000000000035 /* PBXContainerItemProxy */;
 		};
-		5CA1E0000000000000000038 = {
+		5CA1E0000000000000000038 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 5CA1E0000000000000000009 /* LatestScores */;
-			targetProxy = 5CA1E0000000000000000037;
+			targetProxy = 5CA1E0000000000000000037 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		5CA1E0000000000000000043 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-			};
-			name = Debug;
-		};
-		5CA1E0000000000000000044 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_NO_COMMON_BLOCKS = YES;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
 		5CA1E000000000000000000F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -543,9 +491,11 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -576,9 +526,11 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -602,7 +554,11 @@
 				INFOPLIST_FILE = "Config/LatestScoresWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores Widget";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
 				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -626,7 +582,11 @@
 				INFOPLIST_FILE = "Config/LatestScoresWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores Widget";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
 				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -652,7 +612,10 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.pablq.PablqApp;
-				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -679,7 +642,10 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.pablq.PablqApp;
-				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -703,7 +669,11 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/LatestScoresWatchWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
-				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
 				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -727,7 +697,11 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/LatestScoresWatchWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
-				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
 				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -781,19 +755,65 @@
 			};
 			name = Release;
 		};
+		5CA1E0000000000000000043 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = QVTTLF22GX;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5CA1E0000000000000000044 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = QVTTLF22GX;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		5CA1E0000000000000000042 = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				5CA1E0000000000000000043 /* Debug */,
-				5CA1E0000000000000000044 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		5CA1E000000000000000000E = {
+		5CA1E000000000000000000E /* Build configuration list for PBXNativeTarget "LatestScores" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5CA1E000000000000000000F /* Debug */,
@@ -802,7 +822,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5CA1E0000000000000000016 = {
+		5CA1E0000000000000000016 /* Build configuration list for PBXNativeTarget "LatestScoresWidgetExtension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5CA1E0000000000000000017 /* Debug */,
@@ -811,7 +831,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5CA1E000000000000000001E = {
+		5CA1E000000000000000001E /* Build configuration list for PBXNativeTarget "LatestScoresWatch" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5CA1E000000000000000001F /* Debug */,
@@ -820,7 +840,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5CA1E0000000000000000026 = {
+		5CA1E0000000000000000026 /* Build configuration list for PBXNativeTarget "LatestScoresWatchWidgetExtension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5CA1E0000000000000000027 /* Debug */,
@@ -829,11 +849,20 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5CA1E000000000000000002E = {
+		5CA1E000000000000000002E /* Build configuration list for PBXNativeTarget "LatestScoresTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5CA1E000000000000000002F /* Debug */,
 				5CA1E0000000000000000030 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5CA1E0000000000000000042 /* Build configuration list for PBXProject "pablq-app" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5CA1E0000000000000000043 /* Debug */,
+				5CA1E0000000000000000044 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

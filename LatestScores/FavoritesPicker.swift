@@ -40,7 +40,10 @@ struct FavoritesPicker: View {
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
+                .listRowBackground(Color.card)
             }
+            .scrollContentBackground(.hidden)
+            .background(Color.paper)
             .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always))
             .navigationTitle("Your \(league.abbreviation) teams")
             .navigationBarTitleDisplayMode(.inline)
