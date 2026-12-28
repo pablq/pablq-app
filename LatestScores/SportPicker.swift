@@ -26,6 +26,8 @@ struct SportPicker: View {
                                     VStack(spacing: 14) {
                                         Image(systemName: league.symbol)
                                             .font(.system(size: 44))
+                                            // Same box for every symbol, so the names line up.
+                                            .frame(height: 56)
                                             .accessibilityHidden(true)
                                         Text(league.abbreviation)
                                             .font(.headline)
