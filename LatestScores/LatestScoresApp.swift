@@ -2,25 +2,33 @@
 //  LatestScoresApp.swift
 //  LatestScores
 //
-//  Created by Pablo Philipps on 7/4/20.
-//
 
 import SwiftUI
 
 @main
 struct LatestScoresApp: App {
-    @Environment(\.scenePhase) private var scenePhase
-    private let state = AppState()
-    private let appearance = AppAppearance()
+    /// The league on screen, remembered between launches like the website's last league.
+    @AppStorage("league") private var selection: League = .nba
+
+    init() {
+        // First launch: open a league with favorites, if any were synced from iCloud.
+        if UserDefaults.standard.string(forKey: "league") == nil,
+           let league = League.allCases.first(where: { !Favorites.shared.teams(in: $0).isEmpty }) {
+            selection = league
+        }
+    }
 
     var body: some Scene {
         WindowGroup {
-            SportsListView(appState: state)
-                .onOpenURL { state.dispatch(action: .appLaunchedWithDeepLink($0)) }
-        }
-        .onChange(of: scenePhase) {
-            if $0 == .active {
-                state.dispatch(action: .appBecameActive)
+            TabView(selection: $selection) {
+                ForEach(League.allCases) { league in
+                    Tab(league.abbreviation, systemImage: league.symbol, value: league) {
+                        LeagueView(league: league)
+                    }
+                }
+            }
+            .onOpenURL { url in
+                if let league = League(url: url) { selection = league }
             }
         }
     }

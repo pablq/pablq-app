@@ -3,258 +3,163 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		8F09984C24B2AEF400B10AB3 /* TitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F09984B24B2AEF400B10AB3 /* TitleView.swift */; };
-		8F09984E24B2AF2900B10AB3 /* SheetHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F09984D24B2AF2900B10AB3 /* SheetHeaderView.swift */; };
-		8F09985024B2B0A700B10AB3 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F09984F24B2B0A700B10AB3 /* LoadingView.swift */; };
-		8F09985224B2B10600B10AB3 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F09985124B2B10600B10AB3 /* EmptyStateView.swift */; };
-		8F117B0D261EAB8200B77985 /* Assets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F117B0C261EAB8200B77985 /* Assets.swift */; };
-		8F27AC4D258553C000A1C3C3 /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4418F624B552C30082F83C /* Game.swift */; };
-		8F27AC5A2585791500A1C3C3 /* HttpClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB59AC224B29C3900ECA2B5 /* HttpClient.swift */; };
-		8F29870025854A4A00EEE688 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8F2986FF25854A4A00EEE688 /* WidgetKit.framework */; };
-		8F29870225854A4A00EEE688 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8F29870125854A4A00EEE688 /* SwiftUI.framework */; };
-		8F29870525854A4A00EEE688 /* LatestScoresWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F29870425854A4A00EEE688 /* LatestScoresWidget.swift */; };
-		8F29870A25854A4F00EEE688 /* LatestScoresWidget.intentdefinition in Sources */ = {isa = PBXBuildFile; fileRef = 8F29870625854A4A00EEE688 /* LatestScoresWidget.intentdefinition */; };
-		8F29870B25854A4F00EEE688 /* LatestScoresWidget.intentdefinition in Sources */ = {isa = PBXBuildFile; fileRef = 8F29870625854A4A00EEE688 /* LatestScoresWidget.intentdefinition */; };
-		8F29870E25854A4F00EEE688 /* LatestScoresWidgetExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 8F2986FD25854A4A00EEE688 /* LatestScoresWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		8F2DC60D2585F5F700522FBE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F2DC60C2585F5F700522FBE /* Assets.xcassets */; };
-		8F2DC6162585F66C00522FBE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8FEA7EB624B138240010FF91 /* Assets.xcassets */; };
-		8F41F37E25BCAEE600AD50FA /* League.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F37D25BCAEE600AD50FA /* League.swift */; };
-		8F41F38B25BCC45300AD50FA /* GameStatusEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F38A25BCC45300AD50FA /* GameStatusEntry.swift */; };
-		8F41F39525BCC48F00AD50FA /* WidgetEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F39425BCC48F00AD50FA /* WidgetEntryView.swift */; };
-		8F41F39B25BCC4B300AD50FA /* WidgetFooterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F39A25BCC4B300AD50FA /* WidgetFooterView.swift */; };
-		8F41F3A125BCC4E100AD50FA /* WidgetConfigurationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F3A025BCC4E100AD50FA /* WidgetConfigurationView.swift */; };
-		8F41F3A725BCC52400AD50FA /* WidgetLastUpdatedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F3A625BCC52400AD50FA /* WidgetLastUpdatedView.swift */; };
-		8F41F3AE25BCC54B00AD50FA /* WidgetTimelineProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F3AD25BCC54B00AD50FA /* WidgetTimelineProvider.swift */; };
-		8F41F3C825BCC74300AD50FA /* AppAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F3C725BCC74200AD50FA /* AppAction.swift */; };
-		8F41F3CE25BCC77300AD50FA /* AppAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F3CD25BCC77300AD50FA /* AppAppearance.swift */; };
-		8F41F42325BD16A600AD50FA /* ConfigNBATeam+StringValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F42225BD16A600AD50FA /* ConfigNBATeam+StringValue.swift */; };
-		8F41F42825BD170C00AD50FA /* League.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F37D25BCAEE600AD50FA /* League.swift */; };
-		8F41F42E25BD1CF000AD50FA /* ConfigLeague+League.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F42D25BD1CF000AD50FA /* ConfigLeague+League.swift */; };
-		8F41F43825BD1D2600AD50FA /* ConfigNFLTeam+StringValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F43725BD1D2600AD50FA /* ConfigNFLTeam+StringValue.swift */; };
-		8F41F43E25BD1D5000AD50FA /* ConfigMLBTeam+StringValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F43D25BD1D5000AD50FA /* ConfigMLBTeam+StringValue.swift */; };
-		8F41F44425BD1D7900AD50FA /* ConfigNHLTeam+StringValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F44325BD1D7900AD50FA /* ConfigNHLTeam+StringValue.swift */; };
-		8F41F46125BD1E3400AD50FA /* ConfigurationIntent+StringValues.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F46025BD1E3400AD50FA /* ConfigurationIntent+StringValues.swift */; };
-		8F4418F824B552C30082F83C /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4418F624B552C30082F83C /* Game.swift */; };
-		8F4418FB24B552DA0082F83C /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4418FA24B552DA0082F83C /* AppState.swift */; };
-		8F4418FE24B5711F0082F83C /* SportCellButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4418FD24B5711F0082F83C /* SportCellButtonStyle.swift */; };
-		8F44190024B5842B0082F83C /* DismissSheetButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4418FF24B5842B0082F83C /* DismissSheetButton.swift */; };
-		8F5BB8DD261EADB50019F32A /* League+LatestScores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F5BB8DC261EADB50019F32A /* League+LatestScores.swift */; };
-		8F5BB8E3261EAE560019F32A /* SwiftUI+LatestScores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F5BB8E2261EAE560019F32A /* SwiftUI+LatestScores.swift */; };
-		8F5BB8EC261EB3570019F32A /* SwiftUI+LatestScores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F5BB8E2261EAE560019F32A /* SwiftUI+LatestScores.swift */; };
-		8F5BB8F1261EB35B0019F32A /* Assets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F117B0C261EAB8200B77985 /* Assets.swift */; };
-		8F6AA74226A6468C002AA376 /* LatestScoresApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FEA7EB224B138230010FF91 /* LatestScoresApp.swift */; };
-		8F6AA74326A6469A002AA376 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4418FA24B552DA0082F83C /* AppState.swift */; };
-		8F6AA74426A6469F002AA376 /* AppAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F3CD25BCC77300AD50FA /* AppAppearance.swift */; };
-		8F6AA74626A646B2002AA376 /* AppAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F3C725BCC74200AD50FA /* AppAction.swift */; };
-		8F6AA74726A646C3002AA376 /* League.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41F37D25BCAEE600AD50FA /* League.swift */; };
-		8F6AA74826A64765002AA376 /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4418F624B552C30082F83C /* Game.swift */; };
-		8F6AA74926A6476F002AA376 /* HttpClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB59AC224B29C3900ECA2B5 /* HttpClient.swift */; };
-		8F6AA74B26A64791002AA376 /* SheetHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F09984D24B2AF2900B10AB3 /* SheetHeaderView.swift */; };
-		8F6AA74C26A6479D002AA376 /* TitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F09984B24B2AEF400B10AB3 /* TitleView.swift */; };
-		8F6AA74F26A647B0002AA376 /* Assets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F117B0C261EAB8200B77985 /* Assets.swift */; };
-		8F6AA75026A647B9002AA376 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F09984F24B2B0A700B10AB3 /* LoadingView.swift */; };
-		8F6AA75126A647BF002AA376 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F09985124B2B10600B10AB3 /* EmptyStateView.swift */; };
-		8F6AA75226A647C5002AA376 /* GameCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FD828DB24B16B6E007D813A /* GameCell.swift */; };
-		8F6AA75326A64806002AA376 /* SwiftUI+LatestScores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F5BB8E2261EAE560019F32A /* SwiftUI+LatestScores.swift */; };
-		8F6AA75426A64816002AA376 /* League+LatestScores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F5BB8DC261EADB50019F32A /* League+LatestScores.swift */; };
-		8F6AA75526A6481A002AA376 /* DismissSheetButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4418FF24B5842B0082F83C /* DismissSheetButton.swift */; };
-		8F6AA75626A6486C002AA376 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8FEA7EB624B138240010FF91 /* Assets.xcassets */; };
-		8F72CF3E24B4032A002CBCD9 /* GameTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F72CF3D24B4032A002CBCD9 /* GameTest.swift */; };
-		8F857067268FEAA200000E67 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F857066268FEAA200000E67 /* Assets.xcassets */; };
-		8F85706E268FEAA200000E67 /* LatestScoresWatchExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 8F85706D268FEAA200000E67 /* LatestScoresWatchExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		8F857077268FEAA200000E67 /* ComplicationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F857076268FEAA200000E67 /* ComplicationController.swift */; };
-		8F857079268FEAA300000E67 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F857078268FEAA300000E67 /* Assets.xcassets */; };
-		8F85707C268FEAA300000E67 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F85707B268FEAA300000E67 /* Preview Assets.xcassets */; };
-		8F857080268FEAA300000E67 /* LatestScoresWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 8F857064268FEA9F00000E67 /* LatestScoresWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		8FB59AC324B29C3900ECA2B5 /* HttpClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB59AC224B29C3900ECA2B5 /* HttpClient.swift */; };
-		8FBF13E726A8CEEF001C937B /* SportsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FBF13E626A8CEEF001C937B /* SportsListView.swift */; };
-		8FBF13E926A8D346001C937B /* GamesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FBF13E826A8D346001C937B /* GamesListView.swift */; };
-		8FBF13EA26A8DEBA001C937B /* SportCellButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4418FD24B5711F0082F83C /* SportCellButtonStyle.swift */; };
-		8FD828DC24B16B6E007D813A /* GameCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FD828DB24B16B6E007D813A /* GameCell.swift */; };
-		8FD828DE24B16CD8007D813A /* SportCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FD828DD24B16CD8007D813A /* SportCell.swift */; };
-		8FEA7EB324B138230010FF91 /* LatestScoresApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FEA7EB224B138230010FF91 /* LatestScoresApp.swift */; };
-		8FEA7EB524B138230010FF91 /* SportsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FEA7EB424B138230010FF91 /* SportsListView.swift */; };
-		8FEA7EB724B138240010FF91 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8FEA7EB624B138240010FF91 /* Assets.xcassets */; };
-		8FEA7EBA24B138240010FF91 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8FEA7EB924B138240010FF91 /* Preview Assets.xcassets */; };
-		8FEA7ED024B138250010FF91 /* LatestScoresUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FEA7ECF24B138250010FF91 /* LatestScoresUITests.swift */; };
-		8FEA7EE024B159340010FF91 /* GamesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FEA7EDF24B159340010FF91 /* GamesListView.swift */; };
-		8FEDB5B42633A49800BF35A6 /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FEDB5B32633A49800BF35A6 /* Strings.swift */; };
+		5CA1E0000000000000000039 /* LatestScoresWidgetExtension.appex */ = {isa = PBXBuildFile; fileRef = 5CA1E0000000000000000012; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5CA1E000000000000000003B /* LatestScoresWatch.app */ = {isa = PBXBuildFile; fileRef = 5CA1E000000000000000001A; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5CA1E000000000000000003D /* LatestScoresWatchWidgetExtension.appex */ = {isa = PBXBuildFile; fileRef = 5CA1E0000000000000000022; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		8F29870C25854A4F00EEE688 /* PBXContainerItemProxy */ = {
+		5CA1E0000000000000000031 = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 8FEA7EA724B138230010FF91 /* Project object */;
+			containerPortal = 5CA1E000000000000000003F;
 			proxyType = 1;
-			remoteGlobalIDString = 8F2986FC25854A4A00EEE688;
-			remoteInfo = "team-widgetExtension";
+			remoteGlobalIDString = 5CA1E0000000000000000011;
+			remoteInfo = LatestScoresWidgetExtension;
 		};
-		8F85706F268FEAA200000E67 /* PBXContainerItemProxy */ = {
+		5CA1E0000000000000000033 = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 8FEA7EA724B138230010FF91 /* Project object */;
+			containerPortal = 5CA1E000000000000000003F;
 			proxyType = 1;
-			remoteGlobalIDString = 8F85706C268FEAA200000E67;
-			remoteInfo = "LatestScoresWatch Extension";
-		};
-		8F85707E268FEAA300000E67 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 8FEA7EA724B138230010FF91 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 8F857063268FEA9F00000E67;
+			remoteGlobalIDString = 5CA1E0000000000000000019;
 			remoteInfo = LatestScoresWatch;
 		};
-		8FEA7EC124B138250010FF91 /* PBXContainerItemProxy */ = {
+		5CA1E0000000000000000035 = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 8FEA7EA724B138230010FF91 /* Project object */;
+			containerPortal = 5CA1E000000000000000003F;
 			proxyType = 1;
-			remoteGlobalIDString = 8FEA7EAE24B138230010FF91;
-			remoteInfo = "pablq-app";
+			remoteGlobalIDString = 5CA1E0000000000000000021;
+			remoteInfo = LatestScoresWatchWidgetExtension;
 		};
-		8FEA7ECC24B138250010FF91 /* PBXContainerItemProxy */ = {
+		5CA1E0000000000000000037 = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 8FEA7EA724B138230010FF91 /* Project object */;
+			containerPortal = 5CA1E000000000000000003F;
 			proxyType = 1;
-			remoteGlobalIDString = 8FEA7EAE24B138230010FF91;
-			remoteInfo = "pablq-app";
+			remoteGlobalIDString = 5CA1E0000000000000000009;
+			remoteInfo = LatestScores;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		8F29870F25854A4F00EEE688 /* Embed App Extensions */ = {
+		5CA1E000000000000000003A /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				8F29870E25854A4F00EEE688 /* LatestScoresWidgetExtension.appex in Embed App Extensions */,
+				5CA1E0000000000000000039,
 			);
-			name = "Embed App Extensions";
+			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8F857081268FEAA400000E67 /* Embed Watch Content */ = {
+		5CA1E000000000000000003C /* Embed Watch Content */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
 			dstSubfolderSpec = 16;
 			files = (
-				8F857080268FEAA300000E67 /* LatestScoresWatch.app in Embed Watch Content */,
+				5CA1E000000000000000003B,
 			);
 			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8F857084268FEAA400000E67 /* Embed App Extensions */ = {
+		5CA1E000000000000000003E /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				8F85706E268FEAA200000E67 /* LatestScoresWatchExtension.appex in Embed App Extensions */,
+				5CA1E000000000000000003D,
 			);
-			name = "Embed App Extensions";
+			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		8F09984B24B2AEF400B10AB3 /* TitleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleView.swift; sourceTree = "<group>"; };
-		8F09984D24B2AF2900B10AB3 /* SheetHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SheetHeaderView.swift; sourceTree = "<group>"; };
-		8F09984F24B2B0A700B10AB3 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
-		8F09985124B2B10600B10AB3 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
-		8F117B0C261EAB8200B77985 /* Assets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Assets.swift; sourceTree = "<group>"; };
-		8F2986FD25854A4A00EEE688 /* LatestScoresWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LatestScoresWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		8F2986FF25854A4A00EEE688 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
-		8F29870125854A4A00EEE688 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
-		8F29870425854A4A00EEE688 /* LatestScoresWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatestScoresWidget.swift; sourceTree = "<group>"; };
-		8F29870625854A4A00EEE688 /* LatestScoresWidget.intentdefinition */ = {isa = PBXFileReference; lastKnownFileType = file.intentdefinition; path = LatestScoresWidget.intentdefinition; sourceTree = "<group>"; };
-		8F29870925854A4F00EEE688 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		8F2DC60C2585F5F700522FBE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		8F41F37D25BCAEE600AD50FA /* League.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = League.swift; sourceTree = "<group>"; };
-		8F41F38A25BCC45300AD50FA /* GameStatusEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStatusEntry.swift; sourceTree = "<group>"; };
-		8F41F39425BCC48F00AD50FA /* WidgetEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetEntryView.swift; sourceTree = "<group>"; };
-		8F41F39A25BCC4B300AD50FA /* WidgetFooterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetFooterView.swift; sourceTree = "<group>"; };
-		8F41F3A025BCC4E100AD50FA /* WidgetConfigurationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetConfigurationView.swift; sourceTree = "<group>"; };
-		8F41F3A625BCC52400AD50FA /* WidgetLastUpdatedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetLastUpdatedView.swift; sourceTree = "<group>"; };
-		8F41F3AD25BCC54B00AD50FA /* WidgetTimelineProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetTimelineProvider.swift; sourceTree = "<group>"; };
-		8F41F3C725BCC74200AD50FA /* AppAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAction.swift; sourceTree = "<group>"; };
-		8F41F3CD25BCC77300AD50FA /* AppAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAppearance.swift; sourceTree = "<group>"; };
-		8F41F3F925BCDD5000AD50FA /* LatestScoresWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LatestScoresWidgetExtension.entitlements; sourceTree = "<group>"; };
-		8F41F42225BD16A600AD50FA /* ConfigNBATeam+StringValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConfigNBATeam+StringValue.swift"; sourceTree = "<group>"; };
-		8F41F42D25BD1CF000AD50FA /* ConfigLeague+League.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConfigLeague+League.swift"; sourceTree = "<group>"; };
-		8F41F43725BD1D2600AD50FA /* ConfigNFLTeam+StringValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConfigNFLTeam+StringValue.swift"; sourceTree = "<group>"; };
-		8F41F43D25BD1D5000AD50FA /* ConfigMLBTeam+StringValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConfigMLBTeam+StringValue.swift"; sourceTree = "<group>"; };
-		8F41F44325BD1D7900AD50FA /* ConfigNHLTeam+StringValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConfigNHLTeam+StringValue.swift"; sourceTree = "<group>"; };
-		8F41F46025BD1E3400AD50FA /* ConfigurationIntent+StringValues.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConfigurationIntent+StringValues.swift"; sourceTree = "<group>"; };
-		8F4418F624B552C30082F83C /* Game.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Game.swift; sourceTree = "<group>"; };
-		8F4418FA24B552DA0082F83C /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
-		8F4418FD24B5711F0082F83C /* SportCellButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportCellButtonStyle.swift; sourceTree = "<group>"; };
-		8F4418FF24B5842B0082F83C /* DismissSheetButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DismissSheetButton.swift; sourceTree = "<group>"; };
-		8F5BB8DC261EADB50019F32A /* League+LatestScores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "League+LatestScores.swift"; sourceTree = "<group>"; };
-		8F5BB8E2261EAE560019F32A /* SwiftUI+LatestScores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SwiftUI+LatestScores.swift"; sourceTree = "<group>"; };
-		8F72CF3D24B4032A002CBCD9 /* GameTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameTest.swift; sourceTree = "<group>"; };
-		8F857064268FEA9F00000E67 /* LatestScoresWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LatestScoresWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		8F857066268FEAA200000E67 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		8F857068268FEAA200000E67 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		8F85706D268FEAA200000E67 /* LatestScoresWatchExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LatestScoresWatchExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		8F857076268FEAA200000E67 /* ComplicationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComplicationController.swift; sourceTree = "<group>"; };
-		8F857078268FEAA300000E67 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		8F85707B268FEAA300000E67 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		8F85707D268FEAA300000E67 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		8FB59AC224B29C3900ECA2B5 /* HttpClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HttpClient.swift; sourceTree = "<group>"; };
-		8FBF13E626A8CEEF001C937B /* SportsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportsListView.swift; sourceTree = "<group>"; };
-		8FBF13E826A8D346001C937B /* GamesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamesListView.swift; sourceTree = "<group>"; };
-		8FD828DB24B16B6E007D813A /* GameCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCell.swift; sourceTree = "<group>"; };
-		8FD828DD24B16CD8007D813A /* SportCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportCell.swift; sourceTree = "<group>"; };
-		8FEA7EAF24B138230010FF91 /* LatestScores.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LatestScores.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		8FEA7EB224B138230010FF91 /* LatestScoresApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatestScoresApp.swift; sourceTree = "<group>"; };
-		8FEA7EB424B138230010FF91 /* SportsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportsListView.swift; sourceTree = "<group>"; };
-		8FEA7EB624B138240010FF91 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		8FEA7EB924B138240010FF91 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		8FEA7EBB24B138240010FF91 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		8FEA7EC024B138250010FF91 /* LatestScoresTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LatestScoresTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		8FEA7EC624B138250010FF91 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		8FEA7ECB24B138250010FF91 /* LatestScoresUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LatestScoresUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		8FEA7ECF24B138250010FF91 /* LatestScoresUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatestScoresUITests.swift; sourceTree = "<group>"; };
-		8FEA7ED124B138250010FF91 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		8FEA7EDF24B159340010FF91 /* GamesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamesListView.swift; sourceTree = "<group>"; };
-		8FEDB5B32633A49800BF35A6 /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		5CA1E000000000000000000A /* LatestScores.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LatestScores.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5CA1E0000000000000000012 /* LatestScoresWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LatestScoresWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5CA1E000000000000000001A /* LatestScoresWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LatestScoresWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5CA1E0000000000000000022 /* LatestScoresWatchWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LatestScoresWatchWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5CA1E000000000000000002A /* LatestScoresTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LatestScoresTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5CA1E0000000000000000001 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		5CA1E0000000000000000002 /* SharedWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SharedWidget;
+			sourceTree = "<group>";
+		};
+		5CA1E0000000000000000003 /* LatestScores */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LatestScores;
+			sourceTree = "<group>";
+		};
+		5CA1E0000000000000000004 /* LatestScoresWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LatestScoresWidget;
+			sourceTree = "<group>";
+		};
+		5CA1E0000000000000000005 /* LatestScoresWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LatestScoresWatch;
+			sourceTree = "<group>";
+		};
+		5CA1E0000000000000000006 /* LatestScoresWatchWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LatestScoresWatchWidget;
+			sourceTree = "<group>";
+		};
+		5CA1E0000000000000000007 /* LatestScoresTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LatestScoresTests;
+			sourceTree = "<group>";
+		};
+		5CA1E0000000000000000008 /* Config */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
-		8F2986FA25854A4A00EEE688 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				8F29870225854A4A00EEE688 /* SwiftUI.framework in Frameworks */,
-				8F29870025854A4A00EEE688 /* WidgetKit.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8F85706A268FEAA200000E67 /* Frameworks */ = {
+		5CA1E000000000000000000C = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8FEA7EAC24B138230010FF91 /* Frameworks */ = {
+		5CA1E0000000000000000014 = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8FEA7EBD24B138250010FF91 /* Frameworks */ = {
+		5CA1E000000000000000001C = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8FEA7EC824B138250010FF91 /* Frameworks */ = {
+		5CA1E0000000000000000024 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5CA1E000000000000000002C = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -264,468 +169,240 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		8F117B0B261EAB5800B77985 /* Assets */ = {
+		5CA1E0000000000000000040 = {
 			isa = PBXGroup;
 			children = (
-				8F117B0C261EAB8200B77985 /* Assets.swift */,
-				8FEA7EB624B138240010FF91 /* Assets.xcassets */,
-				8FEDB5B32633A49800BF35A6 /* Strings.swift */,
-			);
-			path = Assets;
-			sourceTree = "<group>";
-		};
-		8F2986FE25854A4A00EEE688 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				8F2986FF25854A4A00EEE688 /* WidgetKit.framework */,
-				8F29870125854A4A00EEE688 /* SwiftUI.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		8F29870325854A4A00EEE688 /* LatestScoresWidget */ = {
-			isa = PBXGroup;
-			children = (
-				8F41F44E25BD1DD300AD50FA /* Config */,
-				8F41F3AC25BCC53A00AD50FA /* Timeline */,
-				8F41F38925BCC2FA00AD50FA /* Model */,
-				8F41F38825BCC2F300AD50FA /* View */,
-				8F29870425854A4A00EEE688 /* LatestScoresWidget.swift */,
-				8F29870925854A4F00EEE688 /* Info.plist */,
-				8F2DC60C2585F5F700522FBE /* Assets.xcassets */,
-			);
-			path = LatestScoresWidget;
-			sourceTree = "<group>";
-		};
-		8F41F38825BCC2F300AD50FA /* View */ = {
-			isa = PBXGroup;
-			children = (
-				8F41F3A025BCC4E100AD50FA /* WidgetConfigurationView.swift */,
-				8F41F39425BCC48F00AD50FA /* WidgetEntryView.swift */,
-				8F41F39A25BCC4B300AD50FA /* WidgetFooterView.swift */,
-				8F41F3A625BCC52400AD50FA /* WidgetLastUpdatedView.swift */,
-			);
-			path = View;
-			sourceTree = "<group>";
-		};
-		8F41F38925BCC2FA00AD50FA /* Model */ = {
-			isa = PBXGroup;
-			children = (
-				8F41F38A25BCC45300AD50FA /* GameStatusEntry.swift */,
-			);
-			path = Model;
-			sourceTree = "<group>";
-		};
-		8F41F3AC25BCC53A00AD50FA /* Timeline */ = {
-			isa = PBXGroup;
-			children = (
-				8F41F3AD25BCC54B00AD50FA /* WidgetTimelineProvider.swift */,
-			);
-			path = Timeline;
-			sourceTree = "<group>";
-		};
-		8F41F44E25BD1DD300AD50FA /* Config */ = {
-			isa = PBXGroup;
-			children = (
-				8F41F42D25BD1CF000AD50FA /* ConfigLeague+League.swift */,
-				8F41F43D25BD1D5000AD50FA /* ConfigMLBTeam+StringValue.swift */,
-				8F41F42225BD16A600AD50FA /* ConfigNBATeam+StringValue.swift */,
-				8F41F43725BD1D2600AD50FA /* ConfigNFLTeam+StringValue.swift */,
-				8F41F44325BD1D7900AD50FA /* ConfigNHLTeam+StringValue.swift */,
-				8F41F46025BD1E3400AD50FA /* ConfigurationIntent+StringValues.swift */,
-				8F29870625854A4A00EEE688 /* LatestScoresWidget.intentdefinition */,
-			);
-			path = Config;
-			sourceTree = "<group>";
-		};
-		8F4418F524B552C30082F83C /* Model */ = {
-			isa = PBXGroup;
-			children = (
-				8F4418F624B552C30082F83C /* Game.swift */,
-				8F41F37D25BCAEE600AD50FA /* League.swift */,
-				8F5BB8DC261EADB50019F32A /* League+LatestScores.swift */,
-			);
-			path = Model;
-			sourceTree = "<group>";
-		};
-		8F5BB907261EC2130019F32A /* Extensions */ = {
-			isa = PBXGroup;
-			children = (
-				8F5BB8E2261EAE560019F32A /* SwiftUI+LatestScores.swift */,
-			);
-			path = Extensions;
-			sourceTree = "<group>";
-		};
-		8F857065268FEA9F00000E67 /* LatestScoresWatch */ = {
-			isa = PBXGroup;
-			children = (
-				8F857066268FEAA200000E67 /* Assets.xcassets */,
-				8F857068268FEAA200000E67 /* Info.plist */,
-			);
-			path = LatestScoresWatch;
-			sourceTree = "<group>";
-		};
-		8F857071268FEAA200000E67 /* LatestScoresWatch Extension */ = {
-			isa = PBXGroup;
-			children = (
-				8FBF13E526A8CECF001C937B /* View */,
-				8F857076268FEAA200000E67 /* ComplicationController.swift */,
-				8F857078268FEAA300000E67 /* Assets.xcassets */,
-				8F85707D268FEAA300000E67 /* Info.plist */,
-				8F85707A268FEAA300000E67 /* Preview Content */,
-			);
-			path = "LatestScoresWatch Extension";
-			sourceTree = "<group>";
-		};
-		8F85707A268FEAA300000E67 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				8F85707B268FEAA300000E67 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		8FA1FF0F24B5521400290496 /* State */ = {
-			isa = PBXGroup;
-			children = (
-				8F41F3C725BCC74200AD50FA /* AppAction.swift */,
-				8F41F3CD25BCC77300AD50FA /* AppAppearance.swift */,
-				8F4418FA24B552DA0082F83C /* AppState.swift */,
-			);
-			path = State;
-			sourceTree = "<group>";
-		};
-		8FBD86D724B292E600D0ED6C /* SportsList */ = {
-			isa = PBXGroup;
-			children = (
-				8FD828DD24B16CD8007D813A /* SportCell.swift */,
-				8F4418FD24B5711F0082F83C /* SportCellButtonStyle.swift */,
-				8FEA7EB424B138230010FF91 /* SportsListView.swift */,
-			);
-			path = SportsList;
-			sourceTree = "<group>";
-		};
-		8FBD86D824B292EF00D0ED6C /* GamesList */ = {
-			isa = PBXGroup;
-			children = (
-				8F4418FF24B5842B0082F83C /* DismissSheetButton.swift */,
-				8F09985124B2B10600B10AB3 /* EmptyStateView.swift */,
-				8FD828DB24B16B6E007D813A /* GameCell.swift */,
-				8FEA7EDF24B159340010FF91 /* GamesListView.swift */,
-				8F09984F24B2B0A700B10AB3 /* LoadingView.swift */,
-				8F09984D24B2AF2900B10AB3 /* SheetHeaderView.swift */,
-				8F09984B24B2AEF400B10AB3 /* TitleView.swift */,
-			);
-			path = GamesList;
-			sourceTree = "<group>";
-		};
-		8FBF13E526A8CECF001C937B /* View */ = {
-			isa = PBXGroup;
-			children = (
-				8FBF13E626A8CEEF001C937B /* SportsListView.swift */,
-				8FBF13E826A8D346001C937B /* GamesListView.swift */,
-			);
-			path = View;
-			sourceTree = "<group>";
-		};
-		8FEA7EA624B138230010FF91 = {
-			isa = PBXGroup;
-			children = (
-				8F41F3F925BCDD5000AD50FA /* LatestScoresWidgetExtension.entitlements */,
-				8FEA7EB124B138230010FF91 /* LatestScores */,
-				8FEA7EC324B138250010FF91 /* LatestScoresTests */,
-				8FEA7ECE24B138250010FF91 /* LatestScoresUITests */,
-				8F29870325854A4A00EEE688 /* LatestScoresWidget */,
-				8F857065268FEA9F00000E67 /* LatestScoresWatch */,
-				8F857071268FEAA200000E67 /* LatestScoresWatch Extension */,
-				8F2986FE25854A4A00EEE688 /* Frameworks */,
-				8FEA7EB024B138230010FF91 /* Products */,
+				5CA1E0000000000000000001 /* Shared */,
+				5CA1E0000000000000000002 /* SharedWidget */,
+				5CA1E0000000000000000003 /* LatestScores */,
+				5CA1E0000000000000000004 /* LatestScoresWidget */,
+				5CA1E0000000000000000005 /* LatestScoresWatch */,
+				5CA1E0000000000000000006 /* LatestScoresWatchWidget */,
+				5CA1E0000000000000000007 /* LatestScoresTests */,
+				5CA1E0000000000000000008 /* Config */,
+				5CA1E0000000000000000041 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		8FEA7EB024B138230010FF91 /* Products */ = {
+		5CA1E0000000000000000041 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				8FEA7EAF24B138230010FF91 /* LatestScores.app */,
-				8FEA7EC024B138250010FF91 /* LatestScoresTests.xctest */,
-				8FEA7ECB24B138250010FF91 /* LatestScoresUITests.xctest */,
-				8F2986FD25854A4A00EEE688 /* LatestScoresWidgetExtension.appex */,
-				8F857064268FEA9F00000E67 /* LatestScoresWatch.app */,
-				8F85706D268FEAA200000E67 /* LatestScoresWatchExtension.appex */,
+				5CA1E000000000000000000A /* LatestScores.app */,
+				5CA1E0000000000000000012 /* LatestScoresWidgetExtension.appex */,
+				5CA1E000000000000000001A /* LatestScoresWatch.app */,
+				5CA1E0000000000000000022 /* LatestScoresWatchWidgetExtension.appex */,
+				5CA1E000000000000000002A /* LatestScoresTests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		8FEA7EB124B138230010FF91 /* LatestScores */ = {
-			isa = PBXGroup;
-			children = (
-				8F117B0B261EAB5800B77985 /* Assets */,
-				8F4418F524B552C30082F83C /* Model */,
-				8FEA7EB824B138240010FF91 /* Preview Content */,
-				8FEA7EE524B15A6A0010FF91 /* Service */,
-				8FA1FF0F24B5521400290496 /* State */,
-				8FEA7EDE24B158AD0010FF91 /* View */,
-				8FEA7EB224B138230010FF91 /* LatestScoresApp.swift */,
-				8FEA7EBB24B138240010FF91 /* Info.plist */,
-			);
-			path = LatestScores;
-			sourceTree = "<group>";
-		};
-		8FEA7EB824B138240010FF91 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				8FEA7EB924B138240010FF91 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		8FEA7EC324B138250010FF91 /* LatestScoresTests */ = {
-			isa = PBXGroup;
-			children = (
-				8F72CF3D24B4032A002CBCD9 /* GameTest.swift */,
-				8FEA7EC624B138250010FF91 /* Info.plist */,
-			);
-			path = LatestScoresTests;
-			sourceTree = "<group>";
-		};
-		8FEA7ECE24B138250010FF91 /* LatestScoresUITests */ = {
-			isa = PBXGroup;
-			children = (
-				8FEA7ECF24B138250010FF91 /* LatestScoresUITests.swift */,
-				8FEA7ED124B138250010FF91 /* Info.plist */,
-			);
-			path = LatestScoresUITests;
-			sourceTree = "<group>";
-		};
-		8FEA7EDE24B158AD0010FF91 /* View */ = {
-			isa = PBXGroup;
-			children = (
-				8F5BB907261EC2130019F32A /* Extensions */,
-				8FBD86D824B292EF00D0ED6C /* GamesList */,
-				8FBD86D724B292E600D0ED6C /* SportsList */,
-			);
-			path = View;
-			sourceTree = "<group>";
-		};
-		8FEA7EE524B15A6A0010FF91 /* Service */ = {
-			isa = PBXGroup;
-			children = (
-				8FB59AC224B29C3900ECA2B5 /* HttpClient.swift */,
-			);
-			path = Service;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		8F2986FC25854A4A00EEE688 /* LatestScoresWidgetExtension */ = {
+		5CA1E0000000000000000009 /* LatestScores */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8F29871225854A4F00EEE688 /* Build configuration list for PBXNativeTarget "LatestScoresWidgetExtension" */;
+			buildConfigurationList = 5CA1E000000000000000000E;
 			buildPhases = (
-				8F2986F925854A4A00EEE688 /* Sources */,
-				8F2986FA25854A4A00EEE688 /* Frameworks */,
-				8F2986FB25854A4A00EEE688 /* Resources */,
+				5CA1E000000000000000000B,
+				5CA1E000000000000000000C,
+				5CA1E000000000000000000D,
+				5CA1E000000000000000003A,
+				5CA1E000000000000000003C,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				5CA1E0000000000000000032,
+				5CA1E0000000000000000034,
 			);
-			name = LatestScoresWidgetExtension;
-			productName = "team-widgetExtension";
-			productReference = 8F2986FD25854A4A00EEE688 /* LatestScoresWidgetExtension.appex */;
-			productType = "com.apple.product-type.app-extension";
-		};
-		8F857063268FEA9F00000E67 /* LatestScoresWatch */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 8F857088268FEAA400000E67 /* Build configuration list for PBXNativeTarget "LatestScoresWatch" */;
-			buildPhases = (
-				8F857062268FEA9F00000E67 /* Resources */,
-				8F857084268FEAA400000E67 /* Embed App Extensions */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				8F857070268FEAA200000E67 /* PBXTargetDependency */,
-			);
-			name = LatestScoresWatch;
-			productName = LatestScoresWatch;
-			productReference = 8F857064268FEA9F00000E67 /* LatestScoresWatch.app */;
-			productType = "com.apple.product-type.application.watchapp2";
-		};
-		8F85706C268FEAA200000E67 /* LatestScoresWatchExtension */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 8F857087268FEAA400000E67 /* Build configuration list for PBXNativeTarget "LatestScoresWatchExtension" */;
-			buildPhases = (
-				8F857069268FEAA200000E67 /* Sources */,
-				8F85706A268FEAA200000E67 /* Frameworks */,
-				8F85706B268FEAA200000E67 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = LatestScoresWatchExtension;
-			productName = "LatestScoresWatch Extension";
-			productReference = 8F85706D268FEAA200000E67 /* LatestScoresWatchExtension.appex */;
-			productType = "com.apple.product-type.watchkit2-extension";
-		};
-		8FEA7EAE24B138230010FF91 /* LatestScores */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 8FEA7ED424B138250010FF91 /* Build configuration list for PBXNativeTarget "LatestScores" */;
-			buildPhases = (
-				8F0A519A261E9E010073792F /* Swiftlint */,
-				8FEA7EAB24B138230010FF91 /* Sources */,
-				8FEA7EAC24B138230010FF91 /* Frameworks */,
-				8FEA7EAD24B138230010FF91 /* Resources */,
-				8F29870F25854A4F00EEE688 /* Embed App Extensions */,
-				8F857081268FEAA400000E67 /* Embed Watch Content */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				8F29870D25854A4F00EEE688 /* PBXTargetDependency */,
-				8F85707F268FEAA300000E67 /* PBXTargetDependency */,
+			fileSystemSynchronizedGroups = (
+				5CA1E0000000000000000001 /* Shared */,
+				5CA1E0000000000000000003 /* LatestScores */,
 			);
 			name = LatestScores;
-			productName = "pablq-app";
-			productReference = 8FEA7EAF24B138230010FF91 /* LatestScores.app */;
+			packageProductDependencies = (
+			);
+			productName = LatestScores;
+			productReference = 5CA1E000000000000000000A;
 			productType = "com.apple.product-type.application";
 		};
-		8FEA7EBF24B138250010FF91 /* LatestScoresTests */ = {
+		5CA1E0000000000000000011 /* LatestScoresWidgetExtension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8FEA7ED724B138250010FF91 /* Build configuration list for PBXNativeTarget "LatestScoresTests" */;
+			buildConfigurationList = 5CA1E0000000000000000016;
 			buildPhases = (
-				8FEA7EBC24B138250010FF91 /* Sources */,
-				8FEA7EBD24B138250010FF91 /* Frameworks */,
-				8FEA7EBE24B138250010FF91 /* Resources */,
+				5CA1E0000000000000000013,
+				5CA1E0000000000000000014,
+				5CA1E0000000000000000015,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				8FEA7EC224B138250010FF91 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5CA1E0000000000000000001 /* Shared */,
+				5CA1E0000000000000000002 /* SharedWidget */,
+				5CA1E0000000000000000004 /* LatestScoresWidget */,
+			);
+			name = LatestScoresWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = LatestScoresWidgetExtension;
+			productReference = 5CA1E0000000000000000012;
+			productType = "com.apple.product-type.app-extension";
+		};
+		5CA1E0000000000000000019 /* LatestScoresWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5CA1E000000000000000001E;
+			buildPhases = (
+				5CA1E000000000000000001B,
+				5CA1E000000000000000001C,
+				5CA1E000000000000000001D,
+				5CA1E000000000000000003E,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5CA1E0000000000000000036,
+			);
+			fileSystemSynchronizedGroups = (
+				5CA1E0000000000000000001 /* Shared */,
+				5CA1E0000000000000000005 /* LatestScoresWatch */,
+			);
+			name = LatestScoresWatch;
+			packageProductDependencies = (
+			);
+			productName = LatestScoresWatch;
+			productReference = 5CA1E000000000000000001A;
+			productType = "com.apple.product-type.application";
+		};
+		5CA1E0000000000000000021 /* LatestScoresWatchWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5CA1E0000000000000000026;
+			buildPhases = (
+				5CA1E0000000000000000023,
+				5CA1E0000000000000000024,
+				5CA1E0000000000000000025,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5CA1E0000000000000000001 /* Shared */,
+				5CA1E0000000000000000002 /* SharedWidget */,
+				5CA1E0000000000000000006 /* LatestScoresWatchWidget */,
+			);
+			name = LatestScoresWatchWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = LatestScoresWatchWidgetExtension;
+			productReference = 5CA1E0000000000000000022;
+			productType = "com.apple.product-type.app-extension";
+		};
+		5CA1E0000000000000000029 /* LatestScoresTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5CA1E000000000000000002E;
+			buildPhases = (
+				5CA1E000000000000000002B,
+				5CA1E000000000000000002C,
+				5CA1E000000000000000002D,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5CA1E0000000000000000038,
+			);
+			fileSystemSynchronizedGroups = (
+				5CA1E0000000000000000007 /* LatestScoresTests */,
 			);
 			name = LatestScoresTests;
-			productName = "pablq-appTests";
-			productReference = 8FEA7EC024B138250010FF91 /* LatestScoresTests.xctest */;
+			packageProductDependencies = (
+			);
+			productName = LatestScoresTests;
+			productReference = 5CA1E000000000000000002A;
 			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		8FEA7ECA24B138250010FF91 /* LatestScoresUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 8FEA7EDA24B138250010FF91 /* Build configuration list for PBXNativeTarget "LatestScoresUITests" */;
-			buildPhases = (
-				8FEA7EC724B138250010FF91 /* Sources */,
-				8FEA7EC824B138250010FF91 /* Frameworks */,
-				8FEA7EC924B138250010FF91 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				8FEA7ECD24B138250010FF91 /* PBXTargetDependency */,
-			);
-			name = LatestScoresUITests;
-			productName = "pablq-appUITests";
-			productReference = 8FEA7ECB24B138250010FF91 /* LatestScoresUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		8FEA7EA724B138230010FF91 /* Project object */ = {
+		5CA1E000000000000000003F /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1250;
-				LastUpgradeCheck = 1200;
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
 				TargetAttributes = {
-					8F2986FC25854A4A00EEE688 = {
-						CreatedOnToolsVersion = 12.2;
+					5CA1E0000000000000000009 = {
+						CreatedOnToolsVersion = 26.0;
 					};
-					8F857063268FEA9F00000E67 = {
-						CreatedOnToolsVersion = 12.5.1;
+					5CA1E0000000000000000011 = {
+						CreatedOnToolsVersion = 26.0;
 					};
-					8F85706C268FEAA200000E67 = {
-						CreatedOnToolsVersion = 12.5.1;
+					5CA1E0000000000000000019 = {
+						CreatedOnToolsVersion = 26.0;
 					};
-					8FEA7EAE24B138230010FF91 = {
-						CreatedOnToolsVersion = 12.0;
+					5CA1E0000000000000000021 = {
+						CreatedOnToolsVersion = 26.0;
 					};
-					8FEA7EBF24B138250010FF91 = {
-						CreatedOnToolsVersion = 12.0;
-						TestTargetID = 8FEA7EAE24B138230010FF91;
-					};
-					8FEA7ECA24B138250010FF91 = {
-						CreatedOnToolsVersion = 12.0;
-						TestTargetID = 8FEA7EAE24B138230010FF91;
+					5CA1E0000000000000000029 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 5CA1E0000000000000000009;
 					};
 				};
 			};
-			buildConfigurationList = 8FEA7EAA24B138230010FF91 /* Build configuration list for PBXProject "pablq-app" */;
-			compatibilityVersion = "Xcode 9.3";
+			buildConfigurationList = 5CA1E0000000000000000042;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 8FEA7EA624B138230010FF91;
-			productRefGroup = 8FEA7EB024B138230010FF91 /* Products */;
+			mainGroup = 5CA1E0000000000000000040;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5CA1E0000000000000000041 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				8FEA7EAE24B138230010FF91 /* LatestScores */,
-				8FEA7EBF24B138250010FF91 /* LatestScoresTests */,
-				8FEA7ECA24B138250010FF91 /* LatestScoresUITests */,
-				8F2986FC25854A4A00EEE688 /* LatestScoresWidgetExtension */,
-				8F857063268FEA9F00000E67 /* LatestScoresWatch */,
-				8F85706C268FEAA200000E67 /* LatestScoresWatchExtension */,
+				5CA1E0000000000000000009 /* LatestScores */,
+				5CA1E0000000000000000011 /* LatestScoresWidgetExtension */,
+				5CA1E0000000000000000019 /* LatestScoresWatch */,
+				5CA1E0000000000000000021 /* LatestScoresWatchWidgetExtension */,
+				5CA1E0000000000000000029 /* LatestScoresTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		8F2986FB25854A4A00EEE688 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				8F2DC6162585F66C00522FBE /* Assets.xcassets in Resources */,
-				8F2DC60D2585F5F700522FBE /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8F857062268FEA9F00000E67 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				8F857067268FEAA200000E67 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8F85706B268FEAA200000E67 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				8F85707C268FEAA300000E67 /* Preview Assets.xcassets in Resources */,
-				8F6AA75626A6486C002AA376 /* Assets.xcassets in Resources */,
-				8F857079268FEAA300000E67 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8FEA7EAD24B138230010FF91 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				8FEA7EBA24B138240010FF91 /* Preview Assets.xcassets in Resources */,
-				8FEA7EB724B138240010FF91 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8FEA7EBE24B138250010FF91 /* Resources */ = {
+		5CA1E000000000000000000D = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8FEA7EC924B138250010FF91 /* Resources */ = {
+		5CA1E0000000000000000015 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5CA1E000000000000000001D = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5CA1E0000000000000000025 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5CA1E000000000000000002D = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -734,626 +411,434 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		8F0A519A261E9E010073792F /* Swiftlint */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			name = Swiftlint;
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "if which swiftlint >/dev/null; then\n  swiftlint\nelse\n  echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
-		8F2986F925854A4A00EEE688 /* Sources */ = {
+		5CA1E000000000000000000B = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8F41F39525BCC48F00AD50FA /* WidgetEntryView.swift in Sources */,
-				8F29870525854A4A00EEE688 /* LatestScoresWidget.swift in Sources */,
-				8F5BB8F1261EB35B0019F32A /* Assets.swift in Sources */,
-				8F41F38B25BCC45300AD50FA /* GameStatusEntry.swift in Sources */,
-				8F29870A25854A4F00EEE688 /* LatestScoresWidget.intentdefinition in Sources */,
-				8F41F43825BD1D2600AD50FA /* ConfigNFLTeam+StringValue.swift in Sources */,
-				8F41F43E25BD1D5000AD50FA /* ConfigMLBTeam+StringValue.swift in Sources */,
-				8F27AC5A2585791500A1C3C3 /* HttpClient.swift in Sources */,
-				8F41F39B25BCC4B300AD50FA /* WidgetFooterView.swift in Sources */,
-				8F41F44425BD1D7900AD50FA /* ConfigNHLTeam+StringValue.swift in Sources */,
-				8F41F3A725BCC52400AD50FA /* WidgetLastUpdatedView.swift in Sources */,
-				8F41F42325BD16A600AD50FA /* ConfigNBATeam+StringValue.swift in Sources */,
-				8F27AC4D258553C000A1C3C3 /* Game.swift in Sources */,
-				8F41F46125BD1E3400AD50FA /* ConfigurationIntent+StringValues.swift in Sources */,
-				8F41F3AE25BCC54B00AD50FA /* WidgetTimelineProvider.swift in Sources */,
-				8F41F42E25BD1CF000AD50FA /* ConfigLeague+League.swift in Sources */,
-				8F41F42825BD170C00AD50FA /* League.swift in Sources */,
-				8F41F3A125BCC4E100AD50FA /* WidgetConfigurationView.swift in Sources */,
-				8F5BB8EC261EB3570019F32A /* SwiftUI+LatestScores.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8F857069268FEAA200000E67 /* Sources */ = {
+		5CA1E0000000000000000013 = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8FBF13E926A8D346001C937B /* GamesListView.swift in Sources */,
-				8F6AA74726A646C3002AA376 /* League.swift in Sources */,
-				8F6AA74B26A64791002AA376 /* SheetHeaderView.swift in Sources */,
-				8F6AA74326A6469A002AA376 /* AppState.swift in Sources */,
-				8F6AA75326A64806002AA376 /* SwiftUI+LatestScores.swift in Sources */,
-				8F6AA75126A647BF002AA376 /* EmptyStateView.swift in Sources */,
-				8FBF13EA26A8DEBA001C937B /* SportCellButtonStyle.swift in Sources */,
-				8F6AA75026A647B9002AA376 /* LoadingView.swift in Sources */,
-				8F6AA75526A6481A002AA376 /* DismissSheetButton.swift in Sources */,
-				8FBF13E726A8CEEF001C937B /* SportsListView.swift in Sources */,
-				8F6AA74626A646B2002AA376 /* AppAction.swift in Sources */,
-				8F857077268FEAA200000E67 /* ComplicationController.swift in Sources */,
-				8F6AA75426A64816002AA376 /* League+LatestScores.swift in Sources */,
-				8F6AA74926A6476F002AA376 /* HttpClient.swift in Sources */,
-				8F6AA74F26A647B0002AA376 /* Assets.swift in Sources */,
-				8F6AA75226A647C5002AA376 /* GameCell.swift in Sources */,
-				8F6AA74226A6468C002AA376 /* LatestScoresApp.swift in Sources */,
-				8F6AA74426A6469F002AA376 /* AppAppearance.swift in Sources */,
-				8F6AA74826A64765002AA376 /* Game.swift in Sources */,
-				8F6AA74C26A6479D002AA376 /* TitleView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8FEA7EAB24B138230010FF91 /* Sources */ = {
+		5CA1E000000000000000001B = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8F09984E24B2AF2900B10AB3 /* SheetHeaderView.swift in Sources */,
-				8F117B0D261EAB8200B77985 /* Assets.swift in Sources */,
-				8F41F3CE25BCC77300AD50FA /* AppAppearance.swift in Sources */,
-				8F29870B25854A4F00EEE688 /* LatestScoresWidget.intentdefinition in Sources */,
-				8F5BB8DD261EADB50019F32A /* League+LatestScores.swift in Sources */,
-				8FD828DE24B16CD8007D813A /* SportCell.swift in Sources */,
-				8F44190024B5842B0082F83C /* DismissSheetButton.swift in Sources */,
-				8F09985224B2B10600B10AB3 /* EmptyStateView.swift in Sources */,
-				8F09985024B2B0A700B10AB3 /* LoadingView.swift in Sources */,
-				8FB59AC324B29C3900ECA2B5 /* HttpClient.swift in Sources */,
-				8FEA7EE024B159340010FF91 /* GamesListView.swift in Sources */,
-				8F4418F824B552C30082F83C /* Game.swift in Sources */,
-				8FEDB5B42633A49800BF35A6 /* Strings.swift in Sources */,
-				8F41F37E25BCAEE600AD50FA /* League.swift in Sources */,
-				8FEA7EB524B138230010FF91 /* SportsListView.swift in Sources */,
-				8F09984C24B2AEF400B10AB3 /* TitleView.swift in Sources */,
-				8F41F3C825BCC74300AD50FA /* AppAction.swift in Sources */,
-				8F5BB8E3261EAE560019F32A /* SwiftUI+LatestScores.swift in Sources */,
-				8FEA7EB324B138230010FF91 /* LatestScoresApp.swift in Sources */,
-				8F4418FE24B5711F0082F83C /* SportCellButtonStyle.swift in Sources */,
-				8F4418FB24B552DA0082F83C /* AppState.swift in Sources */,
-				8FD828DC24B16B6E007D813A /* GameCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8FEA7EBC24B138250010FF91 /* Sources */ = {
+		5CA1E0000000000000000023 = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8F72CF3E24B4032A002CBCD9 /* GameTest.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		8FEA7EC724B138250010FF91 /* Sources */ = {
+		5CA1E000000000000000002B = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8FEA7ED024B138250010FF91 /* LatestScoresUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		8F29870D25854A4F00EEE688 /* PBXTargetDependency */ = {
+		5CA1E0000000000000000032 = {
 			isa = PBXTargetDependency;
-			target = 8F2986FC25854A4A00EEE688 /* LatestScoresWidgetExtension */;
-			targetProxy = 8F29870C25854A4F00EEE688 /* PBXContainerItemProxy */;
+			target = 5CA1E0000000000000000011 /* LatestScoresWidgetExtension */;
+			targetProxy = 5CA1E0000000000000000031;
 		};
-		8F857070268FEAA200000E67 /* PBXTargetDependency */ = {
+		5CA1E0000000000000000034 = {
 			isa = PBXTargetDependency;
-			target = 8F85706C268FEAA200000E67 /* LatestScoresWatchExtension */;
-			targetProxy = 8F85706F268FEAA200000E67 /* PBXContainerItemProxy */;
+			target = 5CA1E0000000000000000019 /* LatestScoresWatch */;
+			targetProxy = 5CA1E0000000000000000033;
 		};
-		8F85707F268FEAA300000E67 /* PBXTargetDependency */ = {
+		5CA1E0000000000000000036 = {
 			isa = PBXTargetDependency;
-			target = 8F857063268FEA9F00000E67 /* LatestScoresWatch */;
-			targetProxy = 8F85707E268FEAA300000E67 /* PBXContainerItemProxy */;
+			target = 5CA1E0000000000000000021 /* LatestScoresWatchWidgetExtension */;
+			targetProxy = 5CA1E0000000000000000035;
 		};
-		8FEA7EC224B138250010FF91 /* PBXTargetDependency */ = {
+		5CA1E0000000000000000038 = {
 			isa = PBXTargetDependency;
-			target = 8FEA7EAE24B138230010FF91 /* LatestScores */;
-			targetProxy = 8FEA7EC124B138250010FF91 /* PBXContainerItemProxy */;
-		};
-		8FEA7ECD24B138250010FF91 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 8FEA7EAE24B138230010FF91 /* LatestScores */;
-			targetProxy = 8FEA7ECC24B138250010FF91 /* PBXContainerItemProxy */;
+			target = 5CA1E0000000000000000009 /* LatestScores */;
+			targetProxy = 5CA1E0000000000000000037;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		8F29871025854A4F00EEE688 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
-				CODE_SIGN_ENTITLEMENTS = LatestScoresWidgetExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				INFOPLIST_FILE = LatestScoresWidget/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.2;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.4;
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.widget;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		8F29871125854A4F00EEE688 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
-				CODE_SIGN_ENTITLEMENTS = LatestScoresWidgetExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				INFOPLIST_FILE = LatestScoresWidget/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.2;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.4;
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.widget;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		8F857082268FEAA400000E67 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				IBSC_MODULE = LatestScoresWatch_Extension;
-				INFOPLIST_FILE = LatestScoresWatch/Info.plist;
-				MARKETING_VERSION = 1.4;
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = watchos;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 7.4;
-			};
-			name = Debug;
-		};
-		8F857083268FEAA400000E67 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				IBSC_MODULE = LatestScoresWatch_Extension;
-				INFOPLIST_FILE = LatestScoresWatch/Info.plist;
-				MARKETING_VERSION = 1.4;
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = watchos;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 7.4;
-			};
-			name = Release;
-		};
-		8F857085268FEAA400000E67 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"LatestScoresWatch Extension/Preview Content\"";
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = "LatestScoresWatch Extension/Info.plist";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.4;
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp.watchkitextension;
-				PRODUCT_NAME = "${TARGET_NAME}";
-				SDKROOT = watchos;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 7.4;
-			};
-			name = Debug;
-		};
-		8F857086268FEAA400000E67 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"LatestScoresWatch Extension/Preview Content\"";
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = "LatestScoresWatch Extension/Info.plist";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.4;
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp.watchkitextension;
-				PRODUCT_NAME = "${TARGET_NAME}";
-				SDKROOT = watchos;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 7.4;
-			};
-			name = Release;
-		};
-		8FEA7ED224B138250010FF91 /* Debug */ = {
+		5CA1E0000000000000000043 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = QVTTLF22GX;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		8FEA7ED324B138250010FF91 /* Release */ = {
+		5CA1E0000000000000000044 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = QVTTLF22GX;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				SDKROOT = iphoneos;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
-		8FEA7ED524B138250010FF91 /* Debug */ = {
+		5CA1E000000000000000000F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_ENTITLEMENTS = Config/LatestScores.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"LatestScores/Preview Content\"";
-				DEVELOPMENT_TEAM = QVTTLF22GX;
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = LatestScores/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/LatestScores-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		8FEA7ED624B138250010FF91 /* Release */ = {
+		5CA1E0000000000000000010 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_ENTITLEMENTS = Config/LatestScores.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"LatestScores/Preview Content\"";
-				DEVELOPMENT_TEAM = QVTTLF22GX;
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = LatestScores/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/LatestScores-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
-		8FEA7ED824B138250010FF91 /* Debug */ = {
+		5CA1E0000000000000000017 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_ENTITLEMENTS = Config/LatestScoresWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				INFOPLIST_FILE = LatestScoresTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.LatestScoresTests;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/LatestScoresWidget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores Widget";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LatestScores.app/LatestScores";
 			};
 			name = Debug;
 		};
-		8FEA7ED924B138250010FF91 /* Release */ = {
+		5CA1E0000000000000000018 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_ENTITLEMENTS = Config/LatestScoresWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				INFOPLIST_FILE = LatestScoresTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.LatestScoresTests;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/LatestScoresWidget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores Widget";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LatestScores.app/LatestScores";
 			};
 			name = Release;
 		};
-		8FEA7EDB24B138250010FF91 /* Debug */ = {
+		5CA1E000000000000000001F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/LatestScoresWatch.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				INFOPLIST_FILE = LatestScoresUITests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.LatestScoresUITests;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.pablq.PablqApp;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = LatestScores;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Debug;
 		};
-		8FEA7EDC24B138250010FF91 /* Release */ = {
+		5CA1E0000000000000000020 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/LatestScoresWatch.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = QVTTLF22GX;
-				INFOPLIST_FILE = LatestScoresUITests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.LatestScoresUITests;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.pablq.PablqApp;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		5CA1E0000000000000000027 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/LatestScoresWatchWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/LatestScoresWatchWidget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		5CA1E0000000000000000028 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/LatestScoresWatchWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/LatestScoresWatchWidget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Latest Scores";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.PablqApp.watchkitapp.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		5CA1E000000000000000002F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.LatestScoresTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = LatestScores;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LatestScores.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LatestScores";
+			};
+			name = Debug;
+		};
+		5CA1E0000000000000000030 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pablq.LatestScoresTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LatestScores.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LatestScores";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		8F29871225854A4F00EEE688 /* Build configuration list for PBXNativeTarget "LatestScoresWidgetExtension" */ = {
+		5CA1E0000000000000000042 = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8F29871025854A4F00EEE688 /* Debug */,
-				8F29871125854A4F00EEE688 /* Release */,
+				5CA1E0000000000000000043 /* Debug */,
+				5CA1E0000000000000000044 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8F857087268FEAA400000E67 /* Build configuration list for PBXNativeTarget "LatestScoresWatchExtension" */ = {
+		5CA1E000000000000000000E = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8F857085268FEAA400000E67 /* Debug */,
-				8F857086268FEAA400000E67 /* Release */,
+				5CA1E000000000000000000F /* Debug */,
+				5CA1E0000000000000000010 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8F857088268FEAA400000E67 /* Build configuration list for PBXNativeTarget "LatestScoresWatch" */ = {
+		5CA1E0000000000000000016 = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8F857082268FEAA400000E67 /* Debug */,
-				8F857083268FEAA400000E67 /* Release */,
+				5CA1E0000000000000000017 /* Debug */,
+				5CA1E0000000000000000018 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8FEA7EAA24B138230010FF91 /* Build configuration list for PBXProject "pablq-app" */ = {
+		5CA1E000000000000000001E = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8FEA7ED224B138250010FF91 /* Debug */,
-				8FEA7ED324B138250010FF91 /* Release */,
+				5CA1E000000000000000001F /* Debug */,
+				5CA1E0000000000000000020 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8FEA7ED424B138250010FF91 /* Build configuration list for PBXNativeTarget "LatestScores" */ = {
+		5CA1E0000000000000000026 = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8FEA7ED524B138250010FF91 /* Debug */,
-				8FEA7ED624B138250010FF91 /* Release */,
+				5CA1E0000000000000000027 /* Debug */,
+				5CA1E0000000000000000028 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8FEA7ED724B138250010FF91 /* Build configuration list for PBXNativeTarget "LatestScoresTests" */ = {
+		5CA1E000000000000000002E = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8FEA7ED824B138250010FF91 /* Debug */,
-				8FEA7ED924B138250010FF91 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		8FEA7EDA24B138250010FF91 /* Build configuration list for PBXNativeTarget "LatestScoresUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				8FEA7EDB24B138250010FF91 /* Debug */,
-				8FEA7EDC24B138250010FF91 /* Release */,
+				5CA1E000000000000000002F /* Debug */,
+				5CA1E0000000000000000030 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 8FEA7EA724B138230010FF91 /* Project object */;
+	rootObject = 5CA1E000000000000000003F /* Project object */;
 }
