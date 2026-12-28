@@ -70,9 +70,12 @@ struct LeagueView: View {
                     .buttonStyle(.bordered)
             }
         } else {
+            // Placeholder cards hold sample teams; VoiceOver hears "Loading" instead.
             cards([GameSection(group: .laterToday, games: Game.placeholders(count: 6))])
                 .redacted(reason: .placeholder)
                 .allowsHitTesting(false)
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("Loading \(league.abbreviation) scores")
         }
     }
 
@@ -86,6 +89,7 @@ struct LeagueView: View {
                         .foregroundStyle(.secondary)
                         .padding(.horizontal, 4)
                         .padding(.top, 16)
+                        .accessibilityAddTraits(.isHeader)
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 300), spacing: 12)], spacing: 12) {
                         ForEach(section.games) { game in
                             GameCard(game: game, league: league, favorites: favorites)

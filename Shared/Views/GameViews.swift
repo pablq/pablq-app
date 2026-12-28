@@ -10,16 +10,22 @@ import SwiftUI
 struct GameStatusLabel: View {
     let game: Game
 
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
     var body: some View {
         Group {
             if game.state == .live {
                 HStack(spacing: 4) {
                     Image(systemName: "circle.fill")
                         .font(.system(size: 6))
-                        .symbolEffect(.pulse)
+                        .symbolEffect(.pulse, isActive: !reduceMotion)
+                        .accessibilityHidden(true)
                     Text(game.statusText())
                 }
                 .foregroundStyle(Color.live)
+                // Live is shown by color and the dot; say it too.
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("Live, \(game.statusText())")
             } else {
                 Text(game.statusText())
                     .foregroundStyle(.secondary)
@@ -46,12 +52,14 @@ struct TeamScoreRow: View {
     let league: League
     var style: Style = .full
 
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+
     var body: some View {
         let lost = game.isLoser(side)
         HStack(spacing: 8) {
             TeamChip(team: TeamDirectory.team(side.abbr, in: league))
             name
-                .lineLimit(1)
+                .lineLimit(dynamicTypeSize.isAccessibilitySize ? 2 : 1)
             Spacer(minLength: 4)
             if let score = side.score {
                 Text(score, format: .number)

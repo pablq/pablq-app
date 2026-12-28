@@ -34,12 +34,13 @@ struct FavoritesPicker: View {
                         if favorites.contains(team.abbr, in: league) {
                             Image(systemName: "checkmark")
                                 .fontWeight(.semibold)
-                                .accessibilityLabel("Selected")
+                                .accessibilityHidden(true)
                         }
                     }
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
+                .accessibilityAddTraits(favorites.contains(team.abbr, in: league) ? .isSelected : [])
                 .listRowBackground(Color.card)
             }
             .scrollContentBackground(.hidden)
