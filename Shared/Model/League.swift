@@ -32,3 +32,13 @@ enum League: String, CaseIterable, Identifiable, Codable, Sendable {
         self = league
     }
 }
+
+#if DEBUG
+extension League {
+    /// Debug builds only: launching with `-openLeague nhl` opens that sport
+    /// directly, for simulator screenshots without tapping.
+    static var launchArgument: League? {
+        UserDefaults.standard.string(forKey: "openLeague").flatMap(League.init(rawValue:))
+    }
+}
+#endif

@@ -11,6 +11,12 @@ struct LatestScoresApp: App {
     /// is picked, or a widget or link opens one.
     @State private var selection: League?
 
+    init() {
+        #if DEBUG
+        _selection = State(initialValue: League.launchArgument)
+        #endif
+    }
+
     var body: some Scene {
         WindowGroup {
             Group {
