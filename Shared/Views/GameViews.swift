@@ -5,7 +5,7 @@
 
 import SwiftUI
 
-/// "P3 13:08" in amber for live games; start time or final status otherwise.
+/// "P3 13:08" in bold for live games; start time or final status otherwise.
 /// Monospaced, like a scoreboard clock.
 struct GameStatusLabel: View {
     let game: Game
@@ -15,8 +15,7 @@ struct GameStatusLabel: View {
             if game.state == .live {
                 Text(game.statusText())
                     .fontWeight(.bold)
-                    .foregroundStyle(Color.live)
-                    // Live is shown by color; say it too.
+                    // Live is shown by weight; say it too.
                     .accessibilityLabel("Live, \(game.statusText())")
             } else {
                 Text(game.statusText())
@@ -29,7 +28,7 @@ struct GameStatusLabel: View {
     }
 }
 
-/// One team's line in a scoreboard: color chip, nickname and score. The loser
+/// One team's line in a scoreboard: nickname and score. The loser
 /// of a finished game is muted, and score changes roll like a scoreboard.
 struct TeamScoreRow: View {
     let side: Game.Side
@@ -41,7 +40,6 @@ struct TeamScoreRow: View {
     var body: some View {
         let lost = game.isLoser(side)
         HStack(spacing: 8) {
-            TeamChip(team: TeamDirectory.team(side.abbr, in: league))
             // One name per team: "Blackhawks", not "Chicago Blackhawks".
             Text(side.name)
                 .lineLimit(dynamicTypeSize.isAccessibilitySize ? 2 : 1)

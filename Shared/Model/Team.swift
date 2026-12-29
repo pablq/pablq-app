@@ -5,15 +5,13 @@
 
 import SwiftUI
 
-/// A team with its two colors, from the bundled `teams.json`
+/// A team from the bundled `teams.json`
 /// (the same file pablq.website uses for its favorites picker).
 struct Team: Identifiable, Hashable, Sendable {
     let league: League
     let abbr: String
     let location: String
     let name: String
-    let primary: Color
-    let secondary: Color
 
     var id: String { "\(league.rawValue):\(abbr)" }
 
@@ -40,7 +38,7 @@ enum TeamDirectory {
     }
 
     private struct Row: Decodable {
-        let abbr, location, name, color, alt: String
+        let abbr, location, name: String
     }
 
     private static func load() -> [League: [Team]] {
@@ -53,15 +51,7 @@ enum TeamDirectory {
         for (key, list) in rows {
             guard let league = League(rawValue: key) else { continue }
             result[league] = list.map { row in
-                let primary = Color.team(hex: row.color) ?? .gray
-                return Team(
-                    league: league,
-                    abbr: row.abbr,
-                    location: row.location,
-                    name: row.name,
-                    primary: primary,
-                    secondary: Color.team(hex: row.alt) ?? primary
-                )
+                Team(league: league, abbr: row.abbr, location: row.location, name: row.name)
             }
         }
         return result

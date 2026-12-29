@@ -5,7 +5,7 @@
 
 import SwiftUI
 
-/// A league's games in the iPhone app's order, favorites first and striped.
+/// A league's games in the iPhone app's order, favorites first.
 /// No title or headers: the back button is the only chrome.
 struct WatchGamesView: View {
     let league: League
@@ -30,7 +30,7 @@ struct WatchGamesView: View {
                 ContentUnavailableView("No \(league.abbreviation) games today", systemImage: league.symbol)
             } else {
                 List(GameSection.sections(for: games, favorites: favorites).flatMap(\.games)) { game in
-                    WatchGameRow(game: game, league: league, favorites: favorites)
+                    WatchGameRow(game: game, league: league)
                 }
             }
         } else if scoreboard.failed {
@@ -48,15 +48,9 @@ struct WatchGamesView: View {
 private struct WatchGameRow: View {
     let game: Game
     let league: League
-    let favorites: [String]
 
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            if let favorite = game.side(matching: favorites).flatMap({ TeamDirectory.team($0.abbr, in: league) }) {
-                TeamStripe(team: favorite)
-                    .frame(height: 4)
-                    .clipShape(.capsule)
-            }
             GameStatusLabel(game: game)
             TeamScoreRow(side: game.away, game: game, league: league)
             TeamScoreRow(side: game.home, game: game, league: league)

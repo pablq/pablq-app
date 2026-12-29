@@ -131,7 +131,7 @@ private struct RectangularGameView: View {
             Text(game.statusText())
                 .font(.caption2.weight(.bold))
                 .textCase(.uppercase)
-                .foregroundStyle(game.state == .live ? AnyShapeStyle(Color.live) : AnyShapeStyle(.secondary))
+                .foregroundStyle(game.state == .live ? AnyShapeStyle(.primary) : AnyShapeStyle(.secondary))
                 .widgetAccentable()
             row(game.away)
             row(game.home)

@@ -4,7 +4,7 @@ Usage: python3 Tools/LSMark/gen_mark.py <output folder>
 
 Writes:
   mark.json       lit / unlit path data (for embedding elsewhere)
-  favicon.svg     website favicon: Paper in light mode, Night game in dark mode
+  favicon.svg     website favicon: ink on cream in light mode, cream on ink in dark mode
   icon-*.svg      full-bleed app icon sources (light, dark, tinted, watch)
 """
 import json, math, os, sys
@@ -51,8 +51,8 @@ l2, u2 = digit(512 + off, S)
 lit, unlit = " ".join(l1 + l2), " ".join(u1 + u2)
 json.dump({"lit": lit, "unlit": unlit}, open(f"{out}/mark.json", "w"))
 
-PAPER = dict(bg="#f2f0ea", lit="#17191f", dim="#dedbd2")
-NIGHT = dict(bg="#17191f", lit="#ffc14d", dim="#2b2e36")
+PAPER = dict(bg="#faf8f2", lit="#0b0b0b", dim="#e6e3da")
+NIGHT = dict(bg="#0b0b0b", lit="#faf8f2", dim="#242424")
 TINTED = dict(bg="#000000", lit="#ffffff", dim="#2a2a2a")
 
 

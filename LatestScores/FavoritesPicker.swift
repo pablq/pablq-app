@@ -28,7 +28,6 @@ struct FavoritesPicker: View {
                     favorites.toggle(team.abbr, in: league)
                 } label: {
                     HStack(spacing: 12) {
-                        TeamChip(team: team, size: 16)
                         Text("\(team.location == team.name ? "" : team.location + " ")\(Text(team.name).foregroundStyle(.secondary))")
                         Spacer()
                         if favorites.contains(team.abbr, in: league) {

@@ -12,8 +12,8 @@ It writes, into the folder you pass:
 
 | File | Used for |
 |---|---|
-| `icon-light.svg` | iOS app icon, default appearance (Paper) |
-| `icon-dark.svg` | iOS dark app icon and the watch icon (Night game) |
+| `icon-light.svg` | iOS app icon, default appearance (ink on cream) |
+| `icon-dark.svg` | iOS dark app icon and the watch icon (cream on ink) |
 | `icon-tinted.svg` | iOS tinted app icon |
 | `favicon.svg` | pablq.website `public/favicon.svg` (switches with light/dark) |
 | `mark.json` | lit and unlit path data, pasted into the website header in `public/index.html` |

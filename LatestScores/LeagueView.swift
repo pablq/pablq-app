@@ -113,7 +113,7 @@ struct LeagueView: View {
                 ForEach(sections) { section in
                     LazyVGrid(columns: [GridItem(.adaptive(minimum: 300), spacing: 12)], spacing: 10) {
                         ForEach(section.games) { game in
-                            GameCard(game: game, league: league, favorites: favorites)
+                            GameCard(game: game, league: league)
                         }
                     }
                 }
@@ -126,7 +126,7 @@ struct LeagueView: View {
 }
 
 /// The four sports as icons under the navigation bar, like the website's tabs.
-/// An amber dot marks the sport whose scores couldn't refresh.
+/// A dot marks the sport whose scores couldn't refresh.
 private struct LeagueTabs: View {
     let selected: League
     let isStale: Bool
@@ -141,7 +141,7 @@ private struct LeagueTabs: View {
                         .font(.title3)
                         .overlay(alignment: .topTrailing) {
                             if isSelected && isStale {
-                                Circle().fill(Color.live).frame(width: 7, height: 7).offset(x: 6, y: -3)
+                                Circle().fill(.primary).frame(width: 7, height: 7).offset(x: 6, y: -3)
                             }
                         }
                         .frame(maxWidth: .infinity)
