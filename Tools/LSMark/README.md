@@ -38,3 +38,17 @@ Then copy them into the asset catalogs:
 - `LatestScoresWatch/Assets.xcassets/AppIcon.appiconset/AppIcon.png` (dark)
 
 Check with `sips -g hasAlpha AppIcon.png` that the PNG reports `hasAlpha: no`.
+
+## App Store header and search-result images
+
+`gen_promo.py` builds the three promotional images from the mark and an iPhone
+screenshot (the NHL scoreboard one works well):
+
+```sh
+python3 Tools/LSMark/gen_mark.py /tmp/ls-mark
+python3 Tools/LSMark/gen_promo.py /tmp/ls-mark iphone-2-nhl.png /tmp/ls-promo
+```
+
+It writes `universal-16x9.png` (5244 x 2950), `header-21x9.png` (3840 x 1646)
+and `search-results-3x2.png` (3840 x 2560), cream on ink with a faint "88"
+pattern. Needs ImageMagick and SF Pro Display in `/Library/Fonts`.
